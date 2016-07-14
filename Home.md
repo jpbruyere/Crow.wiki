@@ -1,1 +1,3 @@
-Welcome to the Crow wiki!
+CROW is a pure C# graphic toolkit providing widgets for HMI building.
+
+
