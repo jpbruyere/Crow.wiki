@@ -4,6 +4,10 @@ The main idea behind **CROW** is to have a simple toolkit entirely programmed in
 
 Usually, widget toolkits are programmed in c and NET wrapper has to handle complex structure interop duplicating basic widget structure definition.
 
+<p align="center">
+  <img src ="https://github.com/jpbruyere/WikiFiles/blob/master/arch.png"  alt="binding picture"/>
+</p>
+
 With **Crow**, the widgets are entirely programmed in **C#**, using all the facilities essential for easy interface programming:
 
 * Full **OO** programming, ideal for toolkit elements.
