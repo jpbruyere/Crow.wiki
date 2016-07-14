@@ -22,7 +22,9 @@ The source of the binding, which has to be a graphic object has two particularit
 * It define a **Data Source**, used as default target for binding resolution.
 * It's (as a graphical object of CROW) part of the logical tree, defining one Parent, and possibly some children.
 
-.center[[[https://github.com/jpbruyere/WikiFiles/blob/master/binding.png|alt=binding]]]
+<p align="center">
+  <img src ="https://github.com/jpbruyere/WikiFiles/blob/master/binding.png"  alt="binding picture"/>
+</p>
 
 The target could be expressed as a binding path expression, which has the same syntax as file directory parsing:
 
