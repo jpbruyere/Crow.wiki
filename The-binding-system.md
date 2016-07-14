@@ -19,12 +19,28 @@ When setting up a new binding, we define two things:
 
 The source of the binding, which has to be a graphic object has two particularities:
 
-* It define a **Data Source**, used as default target for binding resolution.
+* It defines a **Data Source**, used as default target for binding resolution.
 * It's (as a graphical object of CROW) part of the logical tree, defining one Parent, and possibly some children.
 
 <p align="center">
   <img src ="https://github.com/jpbruyere/WikiFiles/blob/master/binding.png"  alt="binding picture"/>
 </p>
 
+By default, the target instance of the binding is the **datasource** of the **source**. In the following example, the member will be searched among **DataSource** object members.
+```
+Source.Property="{Member}"
+```
+
+If the target expression start with a '/' or '../', target will be search starting from the source instance and parsing the logical tree. As for directory parsing, '..' will reference the parent, and multiple '../' will allow parsing logical tree upward. 
+
+This will referenced the member of the grand father of the source instance.
+``` 
+Property="{../../Member}"
+```
+
+The target expression could also include multiple dot separated mnemonic, the last one referencing the member name, and the others the name of the instances parsed downward in the logical tree. In the following example, the target member will be searched downward among source's named children.
+``` 
+Property="{/Child0.Child1.Member}"
+```
 The target could be expressed as a binding path expression, which has the same syntax as file directory parsing:
 
