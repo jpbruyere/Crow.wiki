@@ -6,7 +6,7 @@ In **CROW**, bindings are realized through code injection of dynamic methods for
 
 # Binding definition
 
-Binding definition is done through serialization facilities. For example, in **XML** bindings are defined using the accolades. _Note that when bindings are set up directly in code, it's not consider as a binding definition, but as the binding itself._
+Binding definition is done through serialization facilities. For example, in **XML**, bindings are defined using the accolades. _Note that when bindings are set up directly in code, it's not consider as a binding definition, but as the binding itself._
 
 When setting up a new binding, we define two things:
 
