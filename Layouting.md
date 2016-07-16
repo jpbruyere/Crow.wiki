@@ -18,6 +18,7 @@ Public Measure Height;
 * **Integer** followed by the _**%**_ signs: declare a proportional size, based on the size of the client area of the parent.
 * **Stretched** keyword: The widget will be stretched to fill the client area of the parent.
 * **Fit** keyword: The widget will be sized on its content.
+
 ### Margin property
 ```
 Public int Margin;
