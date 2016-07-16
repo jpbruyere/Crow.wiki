@@ -23,4 +23,4 @@ Public Measure Height;
 ```
 Public int Margin;
 ```
-Margin is a single int value indicating a gap in pixels between the widget bounds and the client area. By default, this gap is filled with the background fill, but overriding `OnDraw` method could allow you to fill it with whatever.
+Margin is a single int value indicating a gap in pixels between the widget bounds and the client area. By default, this gap is filled with the background fill, but overriding `OnDraw` method could allow you to change it.
