@@ -11,20 +11,22 @@ Binding definition is done through serialization facilities. For example, in **X
 When setting up a new binding, we define two things:
 
 * the **source**: which object is declaring the binding, important for binding path resolution
-* the **target**: could be expressed as a binding path which will be resolved once the source is added to the logical tree of widgets
+* the **target**: could be expressed as a binding path which will be resolved once the source is added to the graphical tree.
 
 ## Binding Path
 
 **Binding resolution** is the binding path resolution, the finding of the target.
+
+<p align="center">
+  <img src ="https://github.com/jpbruyere/WikiFiles/blob/master/binding.png"  alt="binding picture"/>
+</p>
 
 The source of the binding, which has to be a graphic object has two particularities:
 
 * It defines a **Data Source**, used as default target for binding resolution. If **datasource** is not set but the target expression do not follow the logical tree parsing syntax, the resolver will parse logical tree upward until a not null **datasource** is found. If none is found, the root of the logical tree (usually the main window of the application) will be used as **datasource**. 
 * It's (as a graphical object of CROW) part of the logical tree, defining one Parent, and possibly some children.
 
-<p align="center">
-  <img src ="https://github.com/jpbruyere/WikiFiles/blob/master/binding.png"  alt="binding picture"/>
-</p>
+Note that **logical tree** is usually the same as the **graphic tree** but for example in a **combobox**, which has an poppup, the parent in the graphic tree will be for the overlay, to top window. But the parent in the logical tree will be the textbox group from the **combo**.
 
 ### DataSource target
 By default, the target instance of the binding is the **datasource** of the **source**. In the following example, the member will be searched among **DataSource** object members.
@@ -45,3 +47,9 @@ Property="{/Child0.Child1.Member}"
 ```
 The target could be expressed as a binding path expression, which has the same syntax as file directory parsing:
 
+# Binding
+
+Once the binding definition is resolved (the target is found), it creates one or two bindings (one for each direction
+of the update, from source to target, from target to source, or even in the two direction at the same time. The two members involved in a single binding are called:
+* Origin
+* Destination
