@@ -50,6 +50,6 @@ The target could be expressed as a binding path expression, which has the same s
 # Binding
 
 Once the binding definition is resolved (the target is found), it creates one or two bindings (one for each direction
-of the update, from source to target, from target to source, or even in the two direction at the same time. The two members involved in a single binding are called:
+of the update, from source to target, from target to source, or even in the two directions at the same time. The two members involved in a single binding are called:
 * Origin
 * Destination
