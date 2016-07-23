@@ -28,7 +28,7 @@ namespace testCrowOTK
 }
 ```
 ## Hello World Label.
-At this point, you have a working Crow Application. To add your first Label, override the OnLoad Method:
+At this point, you have a working Crow Application. To add your first Label, override the **OnLoad** Method:
 ```
 protected override void OnLoad (EventArgs e)
 {
@@ -37,14 +37,14 @@ protected override void OnLoad (EventArgs e)
 }
 ```
 ## OpenGL Drawing.
-The first imortant thing for drawing with OpenGL behind the Crow widgets, is to enable transparency with blending:
+The first imortant thing for drawing with OpenGL behind the Crow widgets, is to **enable transparency** with [blending](https://www.opengl.org/wiki/Blending):
 ```
 	GL.Enable (EnableCap.Blend);
 	GL.BlendFunc(BlendingFactorSrc.SrcAlpha, BlendingFactorDest.OneMinusSrcAlpha);
 ```
 **Crow.OpenTK** use a basic shader to display a full screen quad. We will use this shader in our example to display a simple textured cube.
 
-The full screen quad is and OpenGL Vertex Array Object. Lets use this class to build a basic cube:
+The full screen quad is an OpenGL [Vertex Array Object](https://www.opengl.org/wiki/Vertex_Specification). Lets use the vaoMesh helper class to build a basic cube **vao**:
 
     cube = vaoMesh.CreateCube ();
 We also need some texture on it, we will use a basic Texture class shiped with the nuget package:
@@ -60,7 +60,7 @@ Let's also define a simple projection to view our cube:
 	Matrix4 modelview = Matrix4.LookAt(new Vector3(5,5,5), Vector3.Zero, Vector3.UnitZ);
 ```
 
-To display the cube, we need to derive the **OnRender** Method and set the MVP matrix of the Crow shader with our projection:
+To display the cube, we need to derive the **OnRender** Method and set the **MVP matrix** of the Crow shader with our projection:
 ```
 public override void OnRender (FrameEventArgs e)
 {			
@@ -71,6 +71,16 @@ public override void OnRender (FrameEventArgs e)
 	cube.Render (BeginMode.Triangles);
 	GL.BindTexture (TextureTarget.Texture2D, 0);
 }
+```
+To have a better idea of the possibilities of Crow, you may load a **Window widget** instead of the simple Label:
+```
+	CrowInterface.AddWidget(
+		new Window () {
+			Title = "Hello World",
+			Width = 200,
+			Height = 200
+		}
+	);
 ```
 
 
