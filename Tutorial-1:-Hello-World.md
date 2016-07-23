@@ -1,5 +1,7 @@
 This early tutorial assumes the os is linux and that you develop with [Monodevelop](http://www.monodevelop.com/).
 
+The full sources of those examples are available in the [GitHub repository](https://github.com/jpbruyere/Crow/tree/master/Tests).
+
 ## Introduction.
 First, create a new Empty C# project.
 
@@ -48,22 +50,27 @@ The full screen quad is and OpenGL Vertex Array Object. Lets use this class to b
 We also need some texture on it, we will use a basic Texture class shiped with the nuget package:
 
     Texture = new Texture ("image/textest.png");
-To display the cube, we need to derive the **OnRender** Method, where we will also set a view Matrix:
+Let's also define a simple projection to view our cube:
+
+```
+	Matrix4 projection =
+		Matrix4.CreatePerspectiveFieldOfView (
+				MathHelper.PiOver4,
+				ClientRectangle.Width / (float)ClientRectangle.Height, 1.0f, 10.0f);
+	Matrix4 modelview = Matrix4.LookAt(new Vector3(5,5,5), Vector3.Zero, Vector3.UnitZ);
+```
+
+To display the cube, we need to derive the **OnRender** Method and set the MVP matrix of the Crow shader with our projection:
 ```
 public override void OnRender (FrameEventArgs e)
 {			
 	base.OnRender (e);
-		Matrix4 projection =
-		Matrix4.CreatePerspectiveFieldOfView (
-			MathHelper.PiOver4,
-			ClientRectangle.Width / (float)ClientRectangle.Height, 1.0f, 10.0f);
-	Matrix4 modelview = Matrix4.LookAt(new Vector3(5,5,5), Vector3.Zero, Vector3.UnitZ);
-		shader.SetMVP(modelview * projection);
+
+	shader.SetMVP(modelview * projection);
 	GL.BindTexture (TextureTarget.Texture2D, texture);
 	cube.Render (BeginMode.Triangles);
 	GL.BindTexture (TextureTarget.Texture2D, 0);
 }
 ```
-
 
 
