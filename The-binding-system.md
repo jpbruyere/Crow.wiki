@@ -26,7 +26,7 @@ The source of the binding, which has to be a graphic object has two particularit
 * It defines a **Data Source**, used as default target for binding resolution. If **datasource** is not set but the target expression do not follow the logical tree parsing syntax, the resolver will parse logical tree upward until a not null **datasource** is found. If none is found, the root of the logical tree (usually the main window of the application) will be used as **datasource**. 
 * It's (as a graphical object of CROW) part of the logical tree, defining one Parent, and possibly some children.
 
-Note that **logical tree** is usually the same as the **graphic tree** but for example in a **combobox**, which has an poppup, the parent in the graphic tree will be for the overlay, to top window. But the parent in the logical tree will be the textbox group from the **combo**.
+Note that **logical tree** is usually the same as the **graphic tree** but for example in a **combobox**, which has a poppup overlay, the parent in the graphic tree will be for the overlay, the top window. But the parent in the logical tree will be the textbox group from the **combo**.
 
 ### DataSource target
 By default, the target instance of the binding is the **datasource** of the **source**. In the following example, the member will be searched among **DataSource** object members.
