@@ -1,12 +1,12 @@
 #### Introduction :
-
 Crow is tested on linux with [Monodevelop](http://www.monodevelop.com/) and the latest [Mono](http://www.mono-project.com/) build (from GIT).
+
 On Windows, it should work with Mono framework >= 4.0.
 
 The full sources of those examples are available in the [GitHub repository](https://github.com/jpbruyere/Crow/tree/master/Tests).
 
 #### First steps :
-. First, create a new Empty C# project.
+. Create a new Empty C# project.
 
 . Add [Crow.OpenTK NuGet package](https://www.nuget.org/packages/Crow.OpenTK). This will provide you with some basic rendering class for `OpenGL` (Texture, Vertex Array Object) as well as the `OpenTKGameWindow` class.
 (_Note that this alpha release of Crow depends on a [pre-release version of OpenTK](https://www.nuget.org/packages/OpenTK.Next/1.2.2336.6514-pre), so, ensure pre-release packages are visible to your NuGet client when adding Crow to your project._)
