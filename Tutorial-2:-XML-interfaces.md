@@ -4,7 +4,7 @@ In this tutorial, we will create interface in XML.
 
 First, create a new empty file called "test.crow". The **.crow** file extension is a convention, not mandatory.
 
-The root element of a crow file may be any **GraphicObject** in the Crow namespace of the Crow.dll assembly or any exported class from the executing assembly. Let's had a basic window to our application:
+The root element of a crow file may be any **GraphicObject** in the Crow namespace of the Crow.dll assembly or any exported class from the executing assembly. Let's add basic window to our application:
 ```xml
 <Window Height="400" Width="300" Title="My first Window">
 ```
