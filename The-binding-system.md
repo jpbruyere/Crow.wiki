@@ -69,7 +69,7 @@ This binding will referenced the `Title` property of the grand father of the sou
 ```
 
 The target expression could also include multiple dot separated mnemonic, the last one referencing the member name, and the others the name of the instances parsed downward in the logical tree. In the following example, the target member will be searched downward among source's named children.
-``` 
+```xml 
 <Window Title="window1">
     <Group Name="topGrp">
         <Group Name="group1">
