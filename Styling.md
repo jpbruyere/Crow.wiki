@@ -1,5 +1,5 @@
 ### Introduction.
-Style define **property** and **event** list(s) for one or multiple **target class(es)**. Their are loaded at the **startup** of the application and **compiled** for a particular class only after a **first instantiation** of that class.
+Style define **property** and **event** list(s) for one or multiple **target class(es)**. Their are loaded at the **startup** of the application and **compiled** for a particular **style key** only after a **first instantiation** of that class.
 
 Styles are defined in **embedded** resources **text files** ending with the **'.style'** extension.
 All resources having **resource id** finishing with the **.style** extension are loaded.
@@ -19,13 +19,19 @@ The **Crow assembly** and the **entry assembly** (application **exe**) are searc
         Focusable = true;
         Height = Fit;
     }
-####Target class(es)
-Class names are first resolved with **full name** (including namespace), and than with the simple **name**, their are **case sensitive**.
+####Target class(es) Id
+Class Id's are first resolved with the **Style** attribute. If empty, the **full name** (including namespace) of the class will be used as styling key. If none of those are defined, the simple **name** of the class is used. Style target are **case sensitive**.
 
 For example you may define a generic style targeting the **Label** class in all namespaces, and define other styles for a Label class in a particular namespace. In the following example, the second one will have priority:
 
     Label { Font = droid, 12; }
     Crow.Label { Font = droid bold, 14; } 
+
+To make a new style for a bunch of labels sharing the same config, You may than add a **Style** attribute to your **XML** code:
+```xml
+<Label Text="normal label"/>
+<Label Style="BlueLabel" Text="this one will surely be blue"/>
+```
 
 Class name(s) may also be omitted inside the style file, and it may than contain only properties:
 
