@@ -11,7 +11,7 @@ The **Crow assembly** and the **entry assembly** (application **exe**) are searc
 ### Syntax
 #####Definition
     StyleKey[, StyleKey...]{
-        PropertyName = expression;
+        MemberName = expression;
         ...;
     }
 #####Example
@@ -40,11 +40,21 @@ To make a new style for a bunch of labels sharing the same config, You may than 
 <Label Style="BlueLabel" Text="this one will surely be blue"/>
 ```
 
-Style key may also be omitted inside the style file, and it may than contain only properties:
+**Style key** may also be omitted inside the style file, and it may than contain only properties:
 
-    PropertyName = expression;
+    MemberName = expression;
     ...;
 
 In this case, the **resource id** is used as the **Style Key**.
 
+####Member Name
+Valid members include public **properties** (having a **Set** accessor) and **Events**. Their are case sensitive.
+
+####Expression
+Expression could be any of the notations accepted in **XML**.
+* value type
+* binding
+* Event handler
+* Inline delegates
+Expression must end with a '**;**', and all opening curly brace should have its closing correspondant.
 For a complete example you may have a look to the [default style](https://github.com/jpbruyere/Crow/blob/master/Default.style) of Crow.
