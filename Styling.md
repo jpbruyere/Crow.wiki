@@ -20,7 +20,9 @@ The **Crow assembly** and the **entry assembly** (application **exe**) are searc
         Height = Fit;
     }
 ####Target class(es)
-Class names are first resolved with **full name** (including namespace), and than with the simple **name**. For example you may define a generic style targeting the **Label** class in all namespaces, and define other styles for a Label class in a particular namespace. In the following example, the second one will have priority:
+Class names are first resolved with **full name** (including namespace), and than with the simple **name**, their are **case sensitive**.
+
+For example you may define a generic style targeting the **Label** class in all namespaces, and define other styles for a Label class in a particular namespace. In the following example, the second one will have priority:
 
     Label { Font = droid, 12; }
     Crow.Label { Font = droid bold, 14; } 
@@ -30,5 +32,7 @@ Class name(s) may also be omitted inside the style file, and it may than contain
     PropertyName = expression;
     ...;
 
-In this case, the **resource id** is used to target a class. It have to match the class's **full name**. For example, if you want to target the **Label** class of Crow, you may add a resource with:
+In this case, the **resource id** is used to target a single class. It has to match the class's **full name**. For example, if you want to target the **Label** class of Crow, you may add a resource with:
 * Resource Id = Crow.Label.style
+
+For a complete example you may have a look to the [default style](https://github.com/jpbruyere/Crow/blob/master/Default.style) of Crow.
