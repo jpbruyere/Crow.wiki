@@ -53,9 +53,9 @@ Valid members include public **properties** (having a **Set** accessor) and **Ev
 ####Expression
 Expression could be any of the notations accepted in **XML**.
 * value type
-* binding
-* Event handler
-* Inline delegates
+* binding :construction: 
+* Event handler :construction:
+* Inline delegates :construction:
 
 Expression must end with a '**;**', and all opening curly brace should have its closing correspondant.
 
