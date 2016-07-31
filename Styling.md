@@ -56,5 +56,7 @@ Expression could be any of the notations accepted in **XML**.
 * binding
 * Event handler
 * Inline delegates
+
 Expression must end with a '**;**', and all opening curly brace should have its closing correspondant.
+
 For a complete example you may have a look to the [default style](https://github.com/jpbruyere/Crow/blob/master/Default.style) of Crow.
