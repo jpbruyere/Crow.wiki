@@ -22,14 +22,14 @@ The **Crow assembly** and the **entry assembly** (application **exe**) are searc
 ####Style Key
 Style key's are case sensitive.
 
-Styling informations are concatenated for a particular class, and the style for a property appearing multiple times with different *style key's** targeting the same class will be chosen in the following order:
+Styling informations are concatenated for a particular class, and the style for a property appearing multiple times with different **style key's** targeting the same class will be chosen in the following order:
 
 1. **Style** property.
 2. full class name (including namespace).
 3. Simple class name.
 
 #####Examples
-You may define a generic style targeting the **Label** class in all namespaces, and define another style for a Label class in a particular namespace. In the following example, the second one will have priority for the **Font** member, but both background will be **DimGray**:
+You may define a generic style targeting the **Label** class in all namespaces, and define another style for a Label class in a particular namespace. In the following example, the second one will have priority for the **Font** member, but both backgrounds will be **DimGray**:
 
     Label { Background = DimGray; Font = droid, 12; }
     Crow.Label { Font = droid bold, 14; } 
