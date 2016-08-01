@@ -49,6 +49,11 @@ In this case, the **resource id** is used as the **Style Key**.
 
 ####Member Name
 Valid members include public **properties** (having a **Set** accessor) and **Events**. Their are case sensitive.
+>**Remark:**
+>Some properties (like **Fit**) store value in other properties (Fit => set **Width** and **Height** to **Measure.Fit**). It's a good idea to avoid using those kind of properties in style files, because their would override other styling properties even if their are redefined with a more specific style key:
+>Imagine the default Label has the **Fit** property set to true in its default style, and you want a more specific style with fixed width to 150 for example, the **Fit** property style will reapply **Measure.Fit** value to Width and Height after having been set to 150 by the Width property style.
+
+>So, to set the default sizing policy in a style, consider using `Width=Fit;Height=Fit` instead of `Fit=true`.
 
 ####Expression
 Expression could be any of the notations accepted in **XML**.
