@@ -8,11 +8,10 @@ The full sources of those examples are available in the [GitHub repository](http
 #### First steps :
 . Create a new Empty C# project.
 
-. Add [Crow.OpenTK NuGet package](https://www.nuget.org/packages/Crow.OpenTK). This will provide you with some basic rendering class for `OpenGL` (Texture, Vertex Array Object) as well as the `OpenTKGameWindow` class.
-(_Note that this alpha release of Crow depends on a [pre-release version of OpenTK](https://www.nuget.org/packages/OpenTK.Next/1.2.2336.6514-pre), so, ensure pre-release packages are visible to your NuGet client when adding Crow to your project._)
+. Add [Crow.OpenTK NuGet package](https://www.nuget.org/packages/Crow.OpenTK). This will provide you with some basic rendering class for `OpenGL` (Texture, Vertex Array Object) as well as the `CrowWindow` class.
 
 . Derive the `CrowWindow` class, and add a static `Main` as the entry point of the program.
-This class is a subclass of the normal OpenTK game window containing the Crow `Interface` object.
+This class is a subclass of the normal OpenTK game window containing the Crow `Interface` controlers.
 ```csharp
 namespace testCrowOTK
 {
