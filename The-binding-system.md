@@ -6,16 +6,16 @@ In **CROW**, bindings are realized through code injection of dynamic methods for
 
 ## Binding definition
 
-Binding definition is done through serialization facilities. For example, in **XML**, bindings are defined using the accolades. _Note that when bindings are set up directly in code, it's not consider as a binding definition, but as the binding itself._
+Binding definition is done through serialization facilities. For example, in **XML**, bindings are defined using the accolades.
 
 When setting up a new binding, we define two things:
 
 * the **source**: which object is declaring the binding, important for binding path resolution
-* the **target**: could be expressed as a binding path which will be resolved once the source is added to the graphical tree.
+* the **target**: could be expressed as a binding path through another node of the graphic tree, or a datasource.
 
 ### Binding Path
 
-**Binding resolution** is the binding path resolution, the finding of the target.
+**Binding resolution** is the binding path resolution, the finding of the target. Bindings are compiled once when an `Instantiator` is created. Resulting dynamic methods are then cached in the instantiator.
 
 <p align="center">
   <img src ="https://github.com/jpbruyere/WikiFiles/blob/master/binding.png"  alt="binding picture"/>
@@ -23,10 +23,10 @@ When setting up a new binding, we define two things:
 
 The source of the binding, which has to be a graphic object has two particularities:
 
-* It defines a **Data Source**, used as default target for binding resolution. If **datasource** is not set but the target expression do not follow the logical tree parsing syntax, the resolver will parse logical tree upward until a not null **datasource** is found. If none is found, the root of the logical tree (usually the main window of the application) will be used as **datasource**. 
+* It defines a **Data Source**, used as default target for binding resolution. If **datasource** is not set but the target expression do not follow the logical tree parsing syntax, the resolver will parse logical tree upward (calling LogicalParent properties) until a not null **datasource** is found. If none is found, the root of the logical tree (the Interface object) will be used as **datasource**. 
 * It's (as a graphical object of CROW) part of the logical tree, defining one Parent, and possibly some children.
 
-Note that **logical tree** is usually the same as the **graphic tree** but for example in a **combobox**, which has a poppup overlay, the parent in the graphic tree will be for the overlay, the top window. But the parent in the logical tree will be the textbox group from the **combo**.
+Note that **logical tree** is usually the same as the **graphic tree** but for example in a **combobox**, which has a poppup overlay, the parent in the graphic tree will be for the overlay, the top interface. But the parent in the logical tree will be the textbox group from the **combo**.
 
 ### DataSource target
 By default, the target instance of the binding is the **datasource** of the **source**. In the following example, the member will be searched among **DataSource** object members.
@@ -37,7 +37,7 @@ By default, the target instance of the binding is the **datasource** of the **so
 In order to be notified of the updates of the `Value` property, the datasource has to implement the **IValueChanged** interface.
 
 ```csharp
-class MainWindow : OpenTKGameWindow , IValueChange
+class MainWindow : CrowWindow , IValueChange
 {
 	#region IValueChange implementation
 	public event EventHandler<ValueChangeEventArgs> ValueChanged;
@@ -59,7 +59,7 @@ Making this test is **mandatory** if you want this property (Value) to appear in
 ### Logical tree target
 The target could be expressed as a binding path expression, which has a similar syntax as file directory parsing.
 
-If the target expression start with a '/' or '../', target will be searched starting from the source instance and parsing the logical tree. As for directory parsing, '..' will reference the parent, and multiple '../' will allow parsing logical tree upward. 
+If the target expression start with '../', target will be searched starting from the source instance and parsing the logical tree. As for directory parsing, '..' will reference the parent, and multiple '../' will allow parsing logical tree upward. 
 
 This binding will referenced the `Title` property of the grand father of the source instance: the `Window`. Each time the Title is changed, the label text will be updated.
 ```xml
