@@ -11,12 +11,12 @@ The full sources of those examples are available in the [GitHub repository](http
 . Add [Crow.OpenTK NuGet package](https://www.nuget.org/packages/Crow.OpenTK). This will provide you with some basic rendering class for `OpenGL` (Texture, Vertex Array Object) as well as the `OpenTKGameWindow` class.
 (_Note that this alpha release of Crow depends on a [pre-release version of OpenTK](https://www.nuget.org/packages/OpenTK.Next/1.2.2336.6514-pre), so, ensure pre-release packages are visible to your NuGet client when adding Crow to your project._)
 
-. Derive the `OpenTKGameWindow` class, and add a static `Main` as the entry point of the program.
+. Derive the `CrowWindow` class, and add a static `Main` as the entry point of the program.
 This class is a subclass of the normal OpenTK game window containing the Crow `Interface` object.
 ```csharp
 namespace testCrowOTK
 {
-	class CrowTest : OpenTKGameWindow
+	class CrowTest : CrowWindow
 	{
 		public CrowTest ()
 			: base(800, 600,"Crow Test with OpenTK"){}
@@ -35,7 +35,7 @@ At this point, you have a working Crow Application. To add your first Label, ove
 protected override void OnLoad (EventArgs e)
 {
 	base.OnLoad (e);
-	CrowInterface.AddWidget(new Label("Hello World"));
+	AddWidget(new Label("Hello World"));
 ```
 #### OpenGL Drawing.
 The first imortant thing for drawing with OpenGL behind the Crow widgets, is to `enable transparency` with [blending](https://www.opengl.org/wiki/Blending):
@@ -78,7 +78,7 @@ public override void OnRender (FrameEventArgs e)
 ```
 To have a better idea of the possibilities of Crow, you may load a `Window` widget instead of the simple Label:
 ```csharp
-	CrowInterface.AddWidget(
+	AddWidget(
 		new Window () {
 			Title = "Hello World",
 			Width = 200,
