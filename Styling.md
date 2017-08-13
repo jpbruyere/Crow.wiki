@@ -9,17 +9,17 @@ Styling for a single **style key** may be split among multiple files, and the sa
 The **Crow assembly** and the **entry assembly** (application **exe**) are searched for styles. Those defined in the **entry assembly** has the priority, and inside the same assembly, only the first occurrence of the pair **StyleKey/Property** is kept.
 
 ### Syntax
-#####Definition
+##### Definition
     StyleKey[, StyleKey...]{
         MemberName = expression;
         ...;
     }
-#####Example
+##### Example
     CheckBox, RadioButton {
         Focusable = true;
         Height = Fit;
     }
-####Style Key
+#### Style Key
 Style key's are case sensitive.
 
 Styling informations are concatenated for a particular class, and the style for a property appearing multiple times with different **style key's** targeting the same class will be chosen in the following order:
@@ -28,7 +28,7 @@ Styling informations are concatenated for a particular class, and the style for 
 2. full class name (including namespace).
 3. Simple class name.
 
-#####Examples
+##### Examples
 You may define a generic style targeting the **Label** class in all namespaces, and define another style for a Label class in a particular namespace. In the following example, the second one will have priority for the **Font** member, but both backgrounds will be **DimGray**:
 
     Label { Background = DimGray; Font = droid, 12; }
@@ -47,7 +47,7 @@ To make a new style for a bunch of labels sharing the same config, You may than 
 
 In this case, the **resource id** is used as the **Style Key**.
 
-####Member Name
+#### Member Name
 Valid members include public **properties** (having a **Set** accessor) and **Events**. Their are case sensitive.
 >**Remark:**
 >Some properties (like **Fit**) store value in other properties (Fit => set **Width** and **Height** to **Measure.Fit**). It's a good idea to avoid using those kind of properties in style files, because their would override other styling properties even if their are redefined with a more specific style key:
@@ -55,12 +55,12 @@ Valid members include public **properties** (having a **Set** accessor) and **Ev
 
 >So, to set the default sizing policy in a style, consider using `Width=Fit;Height=Fit` instead of `Fit=true`.
 
-####Expression
+#### Expression
 Expression could be any of the notations accepted in **XML**.
 * value type
-* binding :construction: 
-* Event handler :construction:
-* Inline delegates :construction:
+* binding 
+* Event handler
+* Inline delegates
 
 Expression must end with a '**;**', and all opening curly brace should have its closing correspondant.
 
