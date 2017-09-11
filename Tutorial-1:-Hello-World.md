@@ -85,5 +85,10 @@ To have a better idea of the possibilities of Crow, you may load a `Window` widg
 		}
 	);
 ```
+#### Going further.
+
+Crow is optimized for now to create interface from [**xml** files](https://github.com/jpbruyere/Crow/tree/master/Tests/Interfaces). Creating more complex interface from code is not recommended as some tasks handled by the xml loader are not present in the default constructor.
+[Tutorial 2](https://github.com/jpbruyere/Crow/wiki/Tutorial-2:-XML-interfaces) will introduce working with xml interfaces.
+
 
 
