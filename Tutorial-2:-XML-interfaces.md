@@ -26,5 +26,5 @@ The dimensions of the widgets may be proportional to the container.
 Loading the resulting interface is done by calling:
 
 ```csharp
-CrowInterface.LoadInterface ("ui/test.crow")
+Load ("ui/test.crow")
 ```
