@@ -4,10 +4,7 @@ Each object that would appear on screen has to be layed out. The [**Interface**]
 This queue accept classes implementing the [**ILayoutable**](https://github.com/jpbruyere/Crow/blob/master/src/GraphicObjects/ILayoutable.cs) interface.
 The [**GraphicObject**](https://github.com/jpbruyere/Crow/blob/master/src/GraphicObjects/GraphicObject.cs) class already implements **ILayoutable**, so for normal widget behavior, default implementation could be sufficient.
 
-
-<p align="center">
-  <img src ="https://github.com/jpbruyere/WikiFiles/blob/master/GraphicObject.png"  alt="layouting picture"/>
-</p>
+[[/images/GraphicObject.png|layouting picture]]
 
 ### **Size** properties
 
