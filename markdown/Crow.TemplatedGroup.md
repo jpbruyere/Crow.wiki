@@ -8,7 +8,7 @@
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - [`PrivateContainer`](Crow.PrivateContainer)
       - [`TemplatedControl`](Crow.TemplatedControl)
         - `TemplatedGroup`
@@ -42,11 +42,11 @@ public class TemplatedGroup : TemplatedControl
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void AddItem(GraphicObject g)` | __ |
+| [[/images/method.jpg]] | `void AddItem(Widget g)` | __ |
 | [[/images/method.jpg]] | `void ClearItems()` | __ |
-| [[/images/method.jpg]] | `bool Contains(GraphicObject goToFind)` | __ |
-| [[/images/method.jpg]] | `GraphicObject FindByName(string nameToFind)` | _override search method from GraphicObject to prevent searching inside template_ |
-| [[/images/method.jpg]] | `void RemoveItem(GraphicObject g)` | __ |
+| [[/images/method.jpg]] | `bool Contains(Widget goToFind)` | __ |
+| [[/images/method.jpg]] | `Widget FindByName(string nameToFind)` | _override search method from GraphicObject to prevent searching inside template_ |
+| [[/images/method.jpg]] | `void RemoveItem(Widget g)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

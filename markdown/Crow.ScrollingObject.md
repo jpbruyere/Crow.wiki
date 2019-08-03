@@ -9,13 +9,12 @@ generic class to build scrolling control in both directions
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - `ScrollingObject`
-      - [`ScrollingTextBox`](Crow.ScrollingTextBox)
 #### Syntax
 
 ```csharp
-public class ScrollingObject : GraphicObject
+public class ScrollingObject : Widget
 ```
 #### Constructors
 
@@ -35,7 +34,7 @@ public class ScrollingObject : GraphicObject
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void onKeyDown(object sender, KeyboardKeyEventArgs e)` | _Process scrolling with arrow keys, home and end keys._ |
+| [[/images/method.jpg]] | `void onKeyDown(object sender, KeyEventArgs e)` | _Process scrolling with arrow keys, home and end keys._ |
 | [[/images/method.jpg]] | `void onMouseWheel(object sender, MouseWheelEventArgs e)` | _Process scrolling vertically, or if shift is down, vertically_ |
 #### Events
 

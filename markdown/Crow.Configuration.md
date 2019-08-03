@@ -33,11 +33,13 @@ public class Configuration
 | :white_large_square: | name | description |
 | --- | --- | --- |
 | [[/images/property.jpg]] | `Global` | __ |
+| [[/images/property.jpg]] | `Names` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
 | [[/images/method.jpg]] | `T Get< T >(string key)` | _retrive the value of the configuration key given in parameter_ |
+| [[/images/method.jpg]] | `void Save()` | __ |
 | [[/images/method.jpg]] | `void Set< T >(string key, T value)` | _store the value of the configuration key given in parameter_ |
 #### Events
 

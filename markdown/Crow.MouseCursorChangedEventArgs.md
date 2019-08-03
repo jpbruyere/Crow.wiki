@@ -18,7 +18,7 @@ public class MouseCursorChangedEventArgs
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MouseCursorChangedEventArgs (XCursor newCursor)` | __
+| [[/images/method.jpg]] | ` MouseCursorChangedEventArgs (MouseCursor newCursor)` | __
 #### Properties
 
 | :white_large_square: | name | description |

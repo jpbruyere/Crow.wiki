@@ -9,7 +9,7 @@ simple container with border
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - [`PrivateContainer`](Crow.PrivateContainer)
       - [`Container`](Crow.Container)
         - `Border`

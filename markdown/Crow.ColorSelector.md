@@ -9,14 +9,14 @@ simple squarred rgb color selector
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - `ColorSelector`
       - [`HueSelector`](Crow.HueSelector)
       - [`SaturationValueSelector`](Crow.SaturationValueSelector)
 #### Syntax
 
 ```csharp
-public class ColorSelector : GraphicObject
+public class ColorSelector : Widget
 ```
 #### Constructors
 

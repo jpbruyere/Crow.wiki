@@ -8,7 +8,7 @@
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - [`PrivateContainer`](Crow.PrivateContainer)
       - [`TemplatedControl`](Crow.TemplatedControl)
         - [`TemplatedGroup`](Crow.TemplatedGroup)
@@ -28,13 +28,13 @@ public class Menu : TemplatedGroup
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `AutomaticOpenning` | __ |
+| [[/images/property.jpg]] | `AutomaticOpening` | __ |
 | [[/images/property.jpg]] | `Orientation` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void AddItem(GraphicObject g)` | __ |
+| [[/images/method.jpg]] | `void AddItem(Widget g)` | __ |
 | [[/images/method.jpg]] | `void onMouseLeave(object sender, MouseMoveEventArgs e)` | __ |
 #### Events
 

@@ -9,7 +9,7 @@ templated control whose content can be hidden and shown on demand
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - [`PrivateContainer`](Crow.PrivateContainer)
       - [`TemplatedControl`](Crow.TemplatedControl)
         - [`TemplatedContainer`](Crow.TemplatedContainer)

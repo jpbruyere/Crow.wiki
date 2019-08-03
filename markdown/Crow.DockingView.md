@@ -7,13 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - [`TemplatedContainer`](Crow.TemplatedContainer)
-          - [`Window`](Crow.Window)
-            - `DockingView`
+- `DockingView`
 #### Syntax
 
 ```csharp

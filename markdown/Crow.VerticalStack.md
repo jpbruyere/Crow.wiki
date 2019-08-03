@@ -9,7 +9,7 @@ group control stacking its children vertically
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - [`Group`](Crow.Group)
       - [`GenericStack`](Crow.GenericStack)
         - `VerticalStack`

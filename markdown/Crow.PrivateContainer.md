@@ -17,7 +17,7 @@ Implement drawing and layouting for a single child, but does not expose child to
 #### Syntax
 
 ```csharp
-public class PrivateContainer : GraphicObject
+public class PrivateContainer : Widget
 ```
 #### Constructors
 
@@ -33,8 +33,8 @@ public class PrivateContainer : GraphicObject
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
 | [[/images/method.jpg]] | `void checkHoverWidget(MouseMoveEventArgs e)` | __ |
-| [[/images/method.jpg]] | `bool Contains(GraphicObject goToFind)` | __ |
-| [[/images/method.jpg]] | `GraphicObject FindByName(string nameToFind)` | __ |
+| [[/images/method.jpg]] | `bool Contains(Widget goToFind)` | __ |
+| [[/images/method.jpg]] | `Widget FindByName(string nameToFind)` | __ |
 | [[/images/method.jpg]] | `void OnChildLayoutChanges(object sender, LayoutingEventArgs arg)` | __ |
 | [[/images/method.jpg]] | `void OnDataSourceChanged(object sender, DataSourceChangeEventArgs e)` | __ |
 | [[/images/method.jpg]] | `void OnLayoutChanges(LayoutingType layoutType)` | _trigger dependant sizing component update_ |

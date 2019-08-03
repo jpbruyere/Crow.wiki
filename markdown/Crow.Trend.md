@@ -8,12 +8,12 @@
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - `Trend`
 #### Syntax
 
 ```csharp
-public class Trend : GraphicObject
+public class Trend : Widget
 ```
 #### Constructors
 

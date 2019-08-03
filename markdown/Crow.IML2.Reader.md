@@ -7,8 +7,13 @@
 
 #### Inheritance Hierarchy
 
-- `XmlTextReader`
-  - `Reader`
+- [`ILayoutable`](Crow.ILayoutable)
+  - [`Widget`](Crow.Widget)
+    - [`PrivateContainer`](Crow.PrivateContainer)
+      - [`TemplatedControl`](Crow.TemplatedControl)
+        - [`TemplatedContainer`](Crow.TemplatedContainer)
+          - `XmlTextReader`
+            - `Reader`
 #### Syntax
 
 ```csharp

@@ -9,7 +9,7 @@ simple container accepting one child
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - [`PrivateContainer`](Crow.PrivateContainer)
       - `Container`
         - [`Border`](Crow.Border)
@@ -33,7 +33,7 @@ public class Container : PrivateContainer
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void SetChild(GraphicObject _child)` | _override this to handle specific steps in child addition in derived class, and don't forget to call the base.SetChild_ |
+| [[/images/method.jpg]] | `void SetChild(Widget _child)` | _override this to handle specific steps in child addition in derived class, and don't forget to call the base.SetChild_ |
 #### Events
 
 | :white_large_square: | name | description |

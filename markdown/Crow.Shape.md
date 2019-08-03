@@ -13,7 +13,7 @@
 #### Syntax
 
 ```csharp
-public class Shape : GraphicObject
+public class Shape : Widget
 ```
 #### Constructors
 
@@ -25,6 +25,7 @@ public class Shape : GraphicObject
 | :white_large_square: | name | description |
 | --- | --- | --- |
 | [[/images/property.jpg]] | `Path` | __ |
+| [[/images/property.jpg]] | `Size` | __ |
 | [[/images/property.jpg]] | `StokeWidth` | __ |
 #### Methods
 

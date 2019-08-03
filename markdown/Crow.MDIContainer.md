@@ -7,10 +7,13 @@
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+- [`IValueChange`](Crow.IValueChange)
+  - [`Widget`](Crow.Widget)
     - [`Group`](Crow.Group)
-      - `MDIContainer`
+      - [`ILayoutable`](Crow.ILayoutable)
+        - [`GraphicObject`](Crow.GraphicObject)
+          - [`Group`](Crow.Group)
+            - `MDIContainer`
 #### Syntax
 
 ```csharp

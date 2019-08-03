@@ -25,10 +25,10 @@ public class Instantiator
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` Instantiator (string path)` | _Initializes a new instance of the Instantiator class._
-| [[/images/method.jpg]] | ` Instantiator (Stream stream, string srcPath=null)` | _Initializes a new instance of the Instantiator class._
-| [[/images/method.jpg]] | ` Instantiator (XmlReader itr)` | _Initializes a new instance of the Instantiator class with an already openned xml reader positionned on the start tag inside the itemTemplate_
-| [[/images/method.jpg]] | ` Instantiator (Type _root, InstanciatorInvoker _loader)` | __
+| [[/images/method.jpg]] | ` Instantiator (Interface _iface, string path)` | _Initializes a new instance of the Instantiator class._
+| [[/images/method.jpg]] | ` Instantiator (Interface _iface, Stream stream, string srcPath=null)` | _Initializes a new instance of the Instantiator class._
+| [[/images/method.jpg]] | ` Instantiator (Interface _iface, XmlReader itr)` | _Initializes a new instance of the Instantiator class with an already openned xml reader positionned on the start tag inside the itemTemplate_
+| [[/images/method.jpg]] | ` Instantiator (Interface _iface, Type _root, InstanciatorInvoker _loader)` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -37,9 +37,9 @@ public class Instantiator
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `Instantiator CreateFromImlFragment(string fragment)` | _Create a new instantiator from IML fragment provided directely as a string_ |
-| [[/images/method.jpg]] | `GraphicObject CreateInstance(Interface iface)` | _Creates a new instance of the GraphicObject compiled in the instantiator and bind it the an interface_ |
-| [[/images/method.jpg]] | `T CreateInstance< T >(Interface iface)` | _Creates a new instance of T compiled in the instantiator and bind it the an interface_ |
+| [[/images/method.jpg]] | `Instantiator CreateFromImlFragment(Interface _iface, string fragment)` | _Create a new instantiator from IML fragment provided directely as a string_ |
+| [[/images/method.jpg]] | `Widget CreateInstance()` | _Creates a new instance of the GraphicObject compiled in the instantiator_ |
+| [[/images/method.jpg]] | `T CreateInstance< T >()` | _Creates a new instance of T compiled in the instantiator and bind it the an interface_ |
 #### Events
 
 | :white_large_square: | name | description |

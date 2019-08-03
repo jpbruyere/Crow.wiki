@@ -9,7 +9,7 @@ Simple grid container Allow symetric placement of children on a grid, excedental
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - [`Group`](Crow.Group)
       - `Grid`
 #### Syntax

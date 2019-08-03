@@ -7,8 +7,13 @@
 
 #### Inheritance Hierarchy
 
-- `EventArgs`
-  - `DataSourceChangeEventArgs`
+- [`ILayoutable`](Crow.ILayoutable)
+  - `Attribute`
+    - [`DesignCategory`](Crow.DesignCategory)
+      - [`TemplatedControl`](Crow.TemplatedControl)
+        - [`TemplatedContainer`](Crow.TemplatedContainer)
+          - `EventArgs`
+            - `DataSourceChangeEventArgs`
 #### Syntax
 
 ```csharp

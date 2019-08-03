@@ -10,8 +10,12 @@ Scrolling text box optimized for monospace fonts, for coding
 
 - [`ILayoutable`](Crow.ILayoutable)
   - [`GraphicObject`](Crow.GraphicObject)
-    - [`ScrollingObject`](Crow.ScrollingObject)
-      - `ScrollingTextBox`
+    - [`PrivateContainer`](Crow.PrivateContainer)
+      - [`TemplatedControl`](Crow.TemplatedControl)
+        - [`TemplatedGroup`](Crow.TemplatedGroup)
+          - [`Fill`](Crow.Fill)
+            - [`SolidColor`](Crow.SolidColor)
+              - `ScrollingTextBox`
 #### Syntax
 
 ```csharp

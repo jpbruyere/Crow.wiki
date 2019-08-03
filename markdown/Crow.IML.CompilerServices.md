@@ -27,6 +27,7 @@ public class CompilerServices
 | --- | --- | --- |
 | [[/images/method.jpg]] | `void emitSetCurInterface(ILGenerator il)` | _Loc0 is the current graphic object and arg2 of loader is the current interface_ |
 | [[/images/method.jpg]] | `void EmitSetValue(ILGenerator il, PropertyInfo pi, object val)` | __ |
+| [[/images/method.jpg]] | `MethodInfo GetExtensionMethods(Assembly assembly, Type extendedType, string methodName)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

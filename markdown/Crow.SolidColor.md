@@ -7,8 +7,13 @@
 
 #### Inheritance Hierarchy
 
-- [`Fill`](Crow.Fill)
-  - `SolidColor`
+- [`ILayoutable`](Crow.ILayoutable)
+  - [`GraphicObject`](Crow.GraphicObject)
+    - [`PrivateContainer`](Crow.PrivateContainer)
+      - [`TemplatedControl`](Crow.TemplatedControl)
+        - [`TemplatedGroup`](Crow.TemplatedGroup)
+          - [`Fill`](Crow.Fill)
+            - `SolidColor`
 #### Syntax
 
 ```csharp

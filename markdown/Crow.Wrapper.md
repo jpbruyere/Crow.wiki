@@ -9,7 +9,7 @@ group control that arrange its children in a direction and jump to the next line
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - [`Group`](Crow.Group)
       - [`GenericStack`](Crow.GenericStack)
         - `Wrapper`

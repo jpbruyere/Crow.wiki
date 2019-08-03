@@ -10,7 +10,7 @@ TemplatedControl's **must** provide a widget of the [`Container`](Container) cla
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - [`PrivateContainer`](Crow.PrivateContainer)
       - [`TemplatedControl`](Crow.TemplatedControl)
         - `TemplatedContainer`
@@ -40,8 +40,8 @@ public class TemplatedContainer : TemplatedControl
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `bool Contains(GraphicObject goToFind)` | __ |
-| [[/images/method.jpg]] | `GraphicObject FindByName(string nameToFind)` | __ |
+| [[/images/method.jpg]] | `bool Contains(Widget goToFind)` | __ |
+| [[/images/method.jpg]] | `Widget FindByName(string nameToFind)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

@@ -31,12 +31,12 @@ namespace Tests
 {
 	public class SimpleGauge : GraphicObject
 	{
-		public SimpleGauge () : base() {}
+		public SimpleGauge (){}
 		public SimpleGauge (Interface iface): base (iface){}
 	}
 }
 ```
-We implement here the constructor accepting the [interface](Crow.Interface) as argument to be able to create this control from the **c#** source. If no constructor is provided, the compiler will create the default parameterless one that will allow us to instantiate the control from [IML](interface-markup-language). But if you choose to implement the interface constructor, you **must** implement also the parameterless one that will not be created automatically by the compiler in that case. Don't forget to call the base constructor with `:base()`.
+We implement here the constructor accepting the [interface](Crow.Interface) as argument to be able to create this control from the **c#** source. If no constructor is provided, the compiler will create the default parameterless one that will allow us to instantiate the control from [IML](interface-markup-language). But if you choose to implement the interface constructor, you **must** implement also the parameterless one that will not be created automatically by the compiler in that case.
 
 #### Adding properties
 For simplicity, lets start with a simple gauge between fixed bounds (_from 0 to 100_), and let's create a **Level** property.

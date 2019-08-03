@@ -10,11 +10,14 @@ templated control for selecting files
 
 - [`ILayoutable`](Crow.ILayoutable)
   - [`GraphicObject`](Crow.GraphicObject)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - [`TemplatedContainer`](Crow.TemplatedContainer)
-          - [`Window`](Crow.Window)
-            - `FileDialog`
+    - [`Group`](Crow.Group)
+      - [`ILayoutable`](Crow.ILayoutable)
+        - [`Widget`](Crow.Widget)
+          - [`PrivateContainer`](Crow.PrivateContainer)
+            - [`TemplatedControl`](Crow.TemplatedControl)
+              - [`TemplatedContainer`](Crow.TemplatedContainer)
+                - [`Window`](Crow.Window)
+                  - `FileDialog`
 #### Syntax
 
 ```csharp

@@ -8,7 +8,7 @@
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - [`PrivateContainer`](Crow.PrivateContainer)
       - [`TemplatedControl`](Crow.TemplatedControl)
         - [`TemplatedContainer`](Crow.TemplatedContainer)
@@ -35,6 +35,7 @@ public class Window : TemplatedContainer
 | [[/images/property.jpg]] | `IsMaximized` | __ |
 | [[/images/property.jpg]] | `IsMinimized` | __ |
 | [[/images/property.jpg]] | `IsNormal` | __ |
+| [[/images/property.jpg]] | `Modal` | __ |
 | [[/images/property.jpg]] | `Movable` | __ |
 | [[/images/property.jpg]] | `Resizable` | __ |
 | [[/images/property.jpg]] | `TitleBarBackground` | _Background of the title bar if any._ |
@@ -43,9 +44,11 @@ public class Window : TemplatedContainer
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
+| [[/images/method.jpg]] | `bool MouseIsIn(Point m)` | __ |
 | [[/images/method.jpg]] | `void MoveAndResize(int XDelta, int YDelta, Direction currentDirection=(Direction) 0)` | _Moves the and resize with the same function entry point, the direction give the kind of move or resize_ |
 | [[/images/method.jpg]] | `void onMouseDown(object sender, MouseButtonEventArgs e)` | __ |
 | [[/images/method.jpg]] | `void onMouseMove(object sender, MouseMoveEventArgs e)` | __ |
+| [[/images/method.jpg]] | `Window Show(Interface iface, string imlPath, bool modal=false)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

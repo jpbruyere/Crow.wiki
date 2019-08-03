@@ -32,10 +32,9 @@ public class Picture : Fill
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void Load(string path)` | _load the image for rendering from the stream given as argument_ |
 | [[/images/method.jpg]] | `implicit operator Picture(string path)` | __ |
 | [[/images/method.jpg]] | `implicit operator string(Picture _pic)` | __ |
-| [[/images/method.jpg]] | `void Paint(Context ctx, Rectangle rect, string subPart="")` | _abstract method to paint the image in the rectangle given in arguments according to the Scale and keepProportion parameters._ |
+| [[/images/method.jpg]] | `void Paint(Context ctx, Rectangle rect, string subPart="")` | _load the image for rendering from the stream given as argument_ |
 | [[/images/method.jpg]] | `object Parse(string path)` | __ |
 | [[/images/method.jpg]] | `string ToString()` | __ |
 #### Events

@@ -18,7 +18,7 @@ public class CrowThread
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` CrowThread (GraphicObject host, ThreadStart start)` | __
+| [[/images/method.jpg]] | ` CrowThread (Widget host, ThreadStart start)` | __
 #### Properties
 
 | :white_large_square: | name | description |

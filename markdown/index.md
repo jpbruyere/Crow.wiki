@@ -17,13 +17,18 @@
 | [`Container`](Crow.Container) | _simple container accepting one child_ |
 | [`CrowThread`](Crow.CrowThread) | _Thread monitored by current interface with Finished event when state==Stopped_ |
 | [`DataSourceChangeEventArgs`](Crow.DataSourceChangeEventArgs) | __ |
+| [`DesignCategory`](Crow.DesignCategory) | __ |
+| [`DesignIgnore`](Crow.DesignIgnore) | __ |
 | [`DirectoryView`](Crow.DirectoryView) | _templated directory viewer_ |
+| [`DockStack`](Crow.DockStack) | __ |
 | [`DockWindow`](Crow.DockWindow) | __ |
 | [`Docker`](Crow.Docker) | __ |
 | [`DockingView`](Crow.DockingView) | __ |
 | [`DocksView`](Crow.DocksView) | __ |
 | [`DragDropEventArgs`](Crow.DragDropEventArgs) | __ |
+| [`DrawingHelpers`](Crow.DrawingHelpers) | __ |
 | [`DynAttribute`](Crow.DynAttribute) | __ |
+| [`EnumSelector`](Crow.EnumSelector) | _Convenient widget for selecting value from enum_ |
 | [`Expandable`](Crow.Expandable) | _templated control whose content can be hidden and shown on demand_ |
 | [`ExtensionsMethods`](Crow.ExtensionsMethods) | __ |
 | [`FileDialog`](Crow.FileDialog) | _templated control for selecting files_ |
@@ -43,6 +48,7 @@
 | [`Instantiator`](Crow.Instantiator) | _Reflexion being very slow, the settings of the starting values for widgets are set by a dynamic method. This method is created on the first instacing and is recalled for further widget instancing._ |
 | [`Interface`](Crow.Interface) | _The Interface Class is the root of crow graphic trees. It is thread safe allowing application to run multiple interfaces in different threads. It provides the Dirty bitmap and zone of the interface to be drawn on screen._ |
 | [`ItemTemplate`](Crow.ItemTemplate) | _Derived from Instantiator with sub data fetching facilities for hierarchical data access._ |
+| [`KeyEventArgs`](Crow.KeyEventArgs) | __ |
 | [`KeyPressEventArgs`](Crow.KeyPressEventArgs) | _Defines the event arguments for KeyPress events. Instances of this class are cached: KeyPressEventArgs should only be used inside the relevant event, unless manually cloned._ |
 | [`KeyboardKeyEventArgs`](Crow.KeyboardKeyEventArgs) | _Defines the event data for KeyboardDevice events._ |
 | [`LQIList`](Crow.LQIList) | __ |
@@ -69,6 +75,7 @@
 | [`PrivateContainer`](Crow.PrivateContainer) | _Implement drawing and layouting for a single child, but does not expose child to allow reuse of container behaviour for widgets that have other xml hierarchy: example TemplatedControl may have 3 children (template,templateItem,content) but behave exactely as a container for layouting and drawing_ |
 | [`ProgressBar`](Crow.ProgressBar) | __ |
 | [`RadioButton`](Crow.RadioButton) | __ |
+| [`Rectangles`](Crow.Rectangles) | __ |
 | [`ReflexionExtensions`](Crow.ReflexionExtensions) | __ |
 | [`SaturationValueSelector`](Crow.SaturationValueSelector) | __ |
 | [`ScrollBar`](Crow.ScrollBar) | _templeted numeric control_ |
@@ -98,11 +105,18 @@
 | [`Trend`](Crow.Trend) | __ |
 | [`ValueChangeEventArgs`](Crow.ValueChangeEventArgs) | __ |
 | [`VerticalStack`](Crow.VerticalStack) | _group control stacking its children vertically_ |
+| [`Widget`](Crow.Widget) | _The base class for all the graphic tree elements._ |
 | [`Window`](Crow.Window) | __ |
 | [`Wrapper`](Crow.Wrapper) | _group control that arrange its children in a direction and jump to the next line or row when no room is left_ |
 | [`XCursor`](Crow.XCursor) | __ |
 | [`XCursorFile`](Crow.XCursorFile) | __ |
+| [`XmlIgnoreAttribute`](Crow.XmlIgnoreAttribute) | __ |
 | [`sharedPicture`](Crow.sharedPicture) | _store data and dimensions for resource sharing_ |
+## `Crow.Coding` namespace
+
+| class | description |
+| --- | --- |
+| [`ParserException`](Crow.Coding.ParserException) | __ |
 ## `Crow.Gradient` namespace
 
 | class | description |
@@ -133,3 +147,19 @@
 | class | description |
 | --- | --- |
 | [`toc`](Crow.XCursorFile.toc) | __ |
+## `Rsvg` namespace
+
+| class | description |
+| --- | --- |
+| [`Global`](Rsvg.Global) | __ |
+| [`Handle`](Rsvg.Handle) | __ |
+## `vkvg` namespace
+
+| class | description |
+| --- | --- |
+| [`Context`](vkvg.Context) | __ |
+| [`Device`](vkvg.Device) | __ |
+| [`NativeMethods`](vkvg.NativeMethods) | __ |
+| [`Pattern`](vkvg.Pattern) | __ |
+| [`Surface`](vkvg.Surface) | __ |
+| [`TextRun`](vkvg.TextRun) | __ |

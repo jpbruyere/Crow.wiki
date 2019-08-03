@@ -8,7 +8,7 @@
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - [`PrivateContainer`](Crow.PrivateContainer)
       - [`TemplatedControl`](Crow.TemplatedControl)
         - [`TemplatedGroup`](Crow.TemplatedGroup)
@@ -39,8 +39,9 @@ public class MenuItem : Menu
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void AddItem(GraphicObject g)` | __ |
+| [[/images/method.jpg]] | `void AddItem(Widget g)` | __ |
 | [[/images/method.jpg]] | `bool MouseIsIn(Point m)` | __ |
+| [[/images/method.jpg]] | `void onMouseClick(object sender, MouseButtonEventArgs e)` | __ |
 | [[/images/method.jpg]] | `void onMouseEnter(object sender, MouseMoveEventArgs e)` | __ |
 | [[/images/method.jpg]] | `void onMouseLeave(object sender, MouseMoveEventArgs e)` | __ |
 #### Events

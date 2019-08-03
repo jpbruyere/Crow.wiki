@@ -14,7 +14,7 @@
 #### Syntax
 
 ```csharp
-public class Label : GraphicObject
+public class Label : Widget
 ```
 #### Constructors
 

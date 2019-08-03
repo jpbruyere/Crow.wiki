@@ -30,7 +30,7 @@ public class TextBox : Label
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void onKeyDown(object sender, KeyboardKeyEventArgs e)` | __ |
+| [[/images/method.jpg]] | `void onKeyDown(object sender, KeyEventArgs e)` | __ |
 | [[/images/method.jpg]] | `void onKeyPress(object sender, KeyPressEventArgs e)` | __ |
 #### Events
 

@@ -18,7 +18,7 @@ public class DragDropEventArgs
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` DragDropEventArgs (GraphicObject source=null, GraphicObject target=null)` | __
+| [[/images/method.jpg]] | ` DragDropEventArgs (Widget source=null, Widget target=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |

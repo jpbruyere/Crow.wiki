@@ -13,7 +13,7 @@
 #### Syntax
 
 ```csharp
-public class TestCairoPatch : GraphicObject
+public class TestCairoPatch : Widget
 ```
 #### Constructors
 

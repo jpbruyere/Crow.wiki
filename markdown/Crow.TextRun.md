@@ -13,7 +13,7 @@
 #### Syntax
 
 ```csharp
-public class TextRun : GraphicObject
+public class TextRun : Widget
 ```
 #### Constructors
 

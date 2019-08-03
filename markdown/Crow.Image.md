@@ -9,12 +9,12 @@ Base widget to display an image. Accepts bitmaps and SVGs.
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - `Image`
 #### Syntax
 
 ```csharp
-public class Image : GraphicObject
+public class Image : Widget
 ```
 #### Constructors
 
