@@ -9,7 +9,7 @@ Implement drawing and layouting for a single child, but does not expose child to
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - `PrivateContainer`
       - [`Container`](Crow.Container)
       - [`IMLContainer`](Crow.IMLContainer)

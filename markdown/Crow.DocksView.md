@@ -8,7 +8,7 @@
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - [`Group`](Crow.Group)
       - `DocksView`
 #### Syntax
@@ -29,9 +29,9 @@ public class DocksView : Group
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void AddChild(GraphicObject g)` | __ |
+| [[/images/method.jpg]] | `void AddChild(Widget g)` | __ |
 | [[/images/method.jpg]] | `void Dock(DockingView dv, Alignment pos)` | __ |
-| [[/images/method.jpg]] | `void RemoveChild(GraphicObject child)` | __ |
+| [[/images/method.jpg]] | `void RemoveChild(Widget child)` | __ |
 | [[/images/method.jpg]] | `void Undock(DockingView dv)` | __ |
 #### Events
 

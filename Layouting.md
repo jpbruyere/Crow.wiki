@@ -1,10 +1,10 @@
 ### Introduction
-Each object that would appear on screen has to be layed out. The [**Interface**](https://github.com/jpbruyere/Crow/blob/master/src/Interface.cs) class implement the main layouting queue in which graphical objects has to be added in order to be rendered.
+Each object that appears on screen has to be layed out. The [**Interface**](https://github.com/jpbruyere/Crow/blob/master/src/Interface.cs) class implement the main layouting queue in which graphical objects has to be added in order to be rendered.
 
-This queue accept classes implementing the [**ILayoutable**](https://github.com/jpbruyere/Crow/blob/master/src/GraphicObjects/ILayoutable.cs) interface.
-The [**GraphicObject**](https://github.com/jpbruyere/Crow/blob/master/src/GraphicObjects/GraphicObject.cs) class already implements **ILayoutable**, so for normal widget behavior, default implementation could be sufficient.
+This queue accept classes implementing the [**ILayoutable**](https://github.com/jpbruyere/Crow/blob/master/src/Widgets/ILayoutable.cs) interface.
+The [**Widget**](https://github.com/jpbruyere/Crow/blob/master/src/Widgets/Widget.cs) class already implements **ILayoutable**, so for normal widget behavior, default implementation could be sufficient.
 
-[[/images/GraphicObject.png|layouting picture]]
+[[/images/Widget.png|layouting picture]]
 
 ### **Size** properties
 

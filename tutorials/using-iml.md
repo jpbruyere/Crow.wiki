@@ -6,7 +6,7 @@ In this tutorial, we will load widgets in our application using the [IML](interf
 #### The IML file creation
 Create a new empty xml or text file called "test.crow". The **.crow** file extension is a convention, not mandatory.
 
-The root element of a crow file may be any **GraphicObject** in the Crow namespace of the Crow.dll assembly or any exported class from the executing assembly derived from [`GraphicObject`](Crow.GraphicObject). Let's declare a [Window](Crow.Window):
+The root element of a crow file may be any **Widget** in the Crow namespace of the Crow.dll assembly or any exported class from the executing assembly derived from [`Widget`](Crow.Widget). Let's declare a [Window](Crow.Window):
 ```xml
 <Window Height="400" Width="50%" Caption="My first Window"/>
 ```

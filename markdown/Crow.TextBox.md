@@ -8,7 +8,7 @@
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - [`Label`](Crow.Label)
       - `TextBox`
 #### Syntax

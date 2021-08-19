@@ -1,9 +1,22 @@
-In this first tutorial, we will create a simple OpenTK application for displaying a Label.
+The basic hello world for crow application.
+- [Prerequisites](#prerequisites)
+- [The minimal C.R.O.W. application](the-minimal-C.R.O.W.-application)
 
-####  Prerequisites
+##  Prerequisites
 - basic knowledge of c#
+- correct installation of crow and required native libraries.
 
-#### The minimal application
+## The minimal C.R.O.W. application
+
+The [**Interface**](Crow.Interface) class is the crow application base class, it controls inputs (keyboard, mouse, ....) and rendering. This class is thread safe, so that a single application may use multiple Interfaces. It uses the IDisposable pattern.
+
+```csharp
+using (Interface app = new Interface ()) {
+	app.Run ();
+}
+```
+
+When instance, the rendering thread is created and live until the Interface is disposed. 
 
 First, create a new Empty C# project and add the [Crow.OpenTK NuGet package](https://www.nuget.org/packages/Crow.OpenTK).
 The `CrowWindow` class derive from `OpenTKGameWindow`, so the minimal app is a lot like what it could be for OpenTK:
@@ -11,15 +24,13 @@ The `CrowWindow` class derive from `OpenTKGameWindow`, so the minimal app is a l
 ```csharp
 namespace Tutorials
 {
-	class CrowTest : CrowWindow
+	class HelloWorld : Interface
 	{
-		public CrowTest ()
-			: base(800, 600,"Crow Test with OpenTK"){}
-		[STAThread]
-		static void Main ()
-		{
-			CrowTest win = new CrowTest ();
-			win.Run (30);
+		static void Main (string[] args) {
+			using (Interface app = new Interface ()) {
+				app.Initialized += (sender, e) => (sender as Interface).Load ("#HelloWorld.helloworld.crow").DataSource = sender;
+				app.Run ();
+			}
 		}
 	}
 }

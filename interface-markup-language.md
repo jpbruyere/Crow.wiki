@@ -20,14 +20,14 @@
 
 ### XML Elements
 
-XML elements may be any class derived from [GraphicObject](Crow.GraphicObject) plus several special tags:
+XML elements may be any class derived from [Widget](Crow.Widget) plus several special tags:
 
 - [Template](Templates)
 - [ItemTemplate](Crow.ItemTemplate)
 
 Depending on the base class derived, an element may accept or not single or multiple children following those rules:
 
-- [GraphicObject](Crow.GraphicObject): no child.
+- [Widget](Crow.Widget): no child.
 - [Container](Crow.Container): single child.
 - [Group](Crow.Group): multiple children.
 - [TemplatedControl](Crow.TemplatedControl): only one Template element.
@@ -36,7 +36,7 @@ Depending on the base class derived, an element may accept or not single or mult
 
 ### XML Attributes
 
-Attributes may be any of the **public properties or events** of the subclass of `GraphicObject` used as element.
+Attributes may be any of the **public properties or events** of the subclass of `Widget` used as element.
 
 Attribute values are converted automatically in the decalring type of the property. Overriding the `ToString`method and providing a `public static **Parse** ` method accepting 1 `string` as argument will control the process for special class or struct used as attribute and requesting a special syntax.
 
@@ -57,14 +57,14 @@ public static Size Parse(string s)
 This will allow to read and write [Size](Crow.Size) attributes in IML with an integer pair separated with a comma.
 
 ```xml
-<GraphicObject MinimumSize="50,50"/>
+<Widget MinimumSize="50,50"/>
 ```
 
 
 Enum` value may be specified with their single name.
 
 ```xml
-<GraphicObject HorizontalAlignment="Left"/>
+<Widget HorizontalAlignment="Left"/>
 ```
 
 Properties accepting a file path, may also accept the hashtag(**#**) prefix for targeting embedded resources inside loaded assemblies.
@@ -75,7 +75,7 @@ Properties accepting a file path, may also accept the hashtag(**#**) prefix for 
 Events attribute accept handler method name (private or public) having corresponding signature.
 
 ```xml
-<GraphicObject MouseClick="onMouseClick1"/>
+<Widget MouseClick="onMouseClick1"/>
 ```
 
 All attribute values may accept [binding expressions](The-binding-system) enclosed in curly brackets.

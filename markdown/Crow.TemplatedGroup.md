@@ -45,7 +45,7 @@ public class TemplatedGroup : TemplatedControl
 | [[/images/method.jpg]] | `void AddItem(Widget g)` | __ |
 | [[/images/method.jpg]] | `void ClearItems()` | __ |
 | [[/images/method.jpg]] | `bool Contains(Widget goToFind)` | __ |
-| [[/images/method.jpg]] | `Widget FindByName(string nameToFind)` | _override search method from GraphicObject to prevent searching inside template_ |
+| [[/images/method.jpg]] | `Widget FindByName(string nameToFind)` | _override search method from Widget to prevent searching inside template_ |
 | [[/images/method.jpg]] | `void RemoveItem(Widget g)` | __ |
 #### Events
 

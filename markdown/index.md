@@ -37,7 +37,7 @@
 | [`GenericStack`](Crow.GenericStack) | _group container that stacked its children horizontally or vertically_ |
 | [`Gradient`](Crow.Gradient) | __ |
 | [`GraduatedSlider`](Crow.GraduatedSlider) | __ |
-| [`GraphicObject`](Crow.GraphicObject) | _The base class for all the graphic tree elements._ |
+| [`Widget`](Crow.Widget) | _The base class for all the graphic tree elements._ |
 | [`Grid`](Crow.Grid) | _Simple grid container Allow symetric placement of children on a grid, excedental child (above grid sizing) are ignored and invisible child keep their place in the grid_ |
 | [`Group`](Crow.Group) | __ |
 | [`GroupBox`](Crow.GroupBox) | _templated container accepting one child_ |

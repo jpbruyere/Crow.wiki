@@ -12,7 +12,7 @@ The following graph will guide you to the right ancestor for your needs:
 </p>
 
 
-## GraphicObject
+## Widget
 --------------
 
 For the purpose of this example, let's create a simple gauge that will display an integer value
@@ -29,7 +29,7 @@ using Crow;
 
 namespace Tests
 {
-	public class SimpleGauge : GraphicObject
+	public class SimpleGauge : Widget
 	{
 		public SimpleGauge (){}
 		public SimpleGauge (Interface iface): base (iface){}
@@ -59,10 +59,10 @@ There are three steps in the setting of a Crow property:
 
 1. First, we have to test against the actual value  (`level==value`), this is **mandatory** for the **[binding system](The-binding-system)** to work property in the case of a two way binding.
 2. Next, we handle what to do with the value, here we store it in a local variable.
-3. Finaly, we have to notify Crow of the value change with `NotifyValueChanged`. It is a helper function defined in [GraphicObject](Crow.GraphicObject) to trigger the ValueChanged events. The property name passed in parameter is **case sensitive**.
+3. Finaly, we have to notify Crow of the value change with `NotifyValueChanged`. It is a helper function defined in [Widget](Crow.Widget) to trigger the ValueChanged events. The property name passed in parameter is **case sensitive**.
 
 #### Drawing
-Now, let's draw our level on screen, for this, we override the `onDraw` method of [GraphicObject](Crow.GraphicObject):
+Now, let's draw our level on screen, for this, we override the `onDraw` method of [Widget](Crow.Widget):
 
 ```csharp
 protected override void onDraw (Context gr)

@@ -11,7 +11,7 @@
   - [`Widget`](Crow.Widget)
     - [`Group`](Crow.Group)
       - [`ILayoutable`](Crow.ILayoutable)
-        - [`GraphicObject`](Crow.GraphicObject)
+        - [`Widget`](Crow.Widget)
           - [`Group`](Crow.Group)
             - `MDIContainer`
 #### Syntax

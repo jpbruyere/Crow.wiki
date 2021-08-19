@@ -41,7 +41,7 @@ public class Widget : ILayoutable, IValueChange
 | [[/images/property.jpg]] | `Background` | _background fill of the control, maybe solid color, gradient, image, or svg_ |
 | [[/images/property.jpg]] | `CacheEnabled` | _If enabled, resulting bitmap of graphic object is cached speeding up rendering of complex object. Default is enabled._ |
 | [[/images/property.jpg]] | `ClientRectangle` | __ |
-| [[/images/property.jpg]] | `ClipToClientRect` | _If true, rendering of GraphicObject is clipped inside client rectangle_ |
+| [[/images/property.jpg]] | `ClipToClientRect` | _If true, rendering of Widget is clipped inside client rectangle_ |
 | [[/images/property.jpg]] | `ContextCommands` | __ |
 | [[/images/property.jpg]] | `CornerRadius` | _to get rounded corners_ |
 | [[/images/property.jpg]] | `DataSource` | _Seek first logical tree upward if logicalParent is set, or seek graphic tree for a not null dataSource that will be active for all descendants having dataSource=null_ |
@@ -49,7 +49,7 @@ public class Widget : ILayoutable, IValueChange
 | [[/images/property.jpg]] | `Fit` | _Helper property used to set width and height to fit in one call_ |
 | [[/images/property.jpg]] | `Focusable` | _Indicate that this object may received focus or not, if not focusable all the descendants are affected._ |
 | [[/images/property.jpg]] | `focusParent` | __ |
-| [[/images/property.jpg]] | `Font` | _Font being used in many controls, it is defined in the base GraphicObject class._ |
+| [[/images/property.jpg]] | `Font` | _Font being used in many controls, it is defined in the base Widget class._ |
 | [[/images/property.jpg]] | `Foreground` | _Foreground fill of the control, usage may be different among derived controls_ |
 | [[/images/property.jpg]] | `ForwardMouseEvents` | _forward mouse events even if an handle is bound_ |
 | [[/images/property.jpg]] | `HasFocus` | _True when this control has the focus, only one control per interface may have it._ |
@@ -68,10 +68,10 @@ public class Widget : ILayoutable, IValueChange
 | [[/images/property.jpg]] | `MaximumSize` | _Maximum width and height for this control, unlimited if null._ |
 | [[/images/property.jpg]] | `MinimumSize` | _Minimal width and height for this control_ |
 | [[/images/property.jpg]] | `MouseRepeat` | _true if holding mouse button down should trigger multiple click events_ |
-| [[/images/property.jpg]] | `Name` | _Name is used in binding to reference other GraphicObjects inside the graphic tree and by template controls to find special element in their template implementation such as a container or a group to put children in._ |
+| [[/images/property.jpg]] | `Name` | _Name is used in binding to reference other Widgets inside the graphic tree and by template controls to find special element in their template implementation such as a container or a group to put children in._ |
 | [[/images/property.jpg]] | `Parent` | _Parent in the graphic tree, used for rendering and layouting_ |
 | [[/images/property.jpg]] | `RegisteredLayoutings` | __ |
-| [[/images/property.jpg]] | `RootDataLevel` | _If true, rendering of GraphicObject is clipped inside client rectangle_ |
+| [[/images/property.jpg]] | `RootDataLevel` | _If true, rendering of Widget is clipped inside client rectangle_ |
 | [[/images/property.jpg]] | `Style` | _Style key to use for this control_ |
 | [[/images/property.jpg]] | `Tag` | _Random value placeholder_ |
 | [[/images/property.jpg]] | `Tooltip` | __ |

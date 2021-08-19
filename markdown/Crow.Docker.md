@@ -8,7 +8,7 @@
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - [`Group`](Crow.Group)
       - `Docker`
 #### Syntax
@@ -30,10 +30,10 @@ public class Docker : Group
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void AddChild(GraphicObject g)` | __ |
+| [[/images/method.jpg]] | `void AddChild(Widget g)` | __ |
 | [[/images/method.jpg]] | `void Dock(DockWindow dw)` | __ |
 | [[/images/method.jpg]] | `void onMouseMove(object sender, MouseMoveEventArgs e)` | __ |
-| [[/images/method.jpg]] | `void RemoveChild(GraphicObject child)` | __ |
+| [[/images/method.jpg]] | `void RemoveChild(Widget child)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

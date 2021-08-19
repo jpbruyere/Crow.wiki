@@ -9,7 +9,7 @@ The base class for all the graphic tree elements.
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - `GraphicObject`
+  - `Widget`
     - [`ColorSelector`](Crow.ColorSelector)
     - [`Group`](Crow.Group)
     - [`Image`](Crow.Image)
@@ -24,13 +24,13 @@ The base class for all the graphic tree elements.
 #### Syntax
 
 ```csharp
-public class GraphicObject : ILayoutable, IValueChange
+public class Widget : ILayoutable, IValueChange
 ```
 #### Constructors
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` GraphicObject (Interface iface)` | _This constructor **must** be used when creating widget from code._
+| [[/images/method.jpg]] | ` Widget (Interface iface)` | _This constructor **must** be used when creating widget from code._
 #### Properties
 
 | :white_large_square: | name | description |
@@ -41,13 +41,13 @@ public class GraphicObject : ILayoutable, IValueChange
 | [[/images/property.jpg]] | `Background` | _background fill of the control, maybe solid color, gradient, image, or svg_ |
 | [[/images/property.jpg]] | `CacheEnabled` | _If enabled, resulting bitmap of graphic object is cached speeding up rendering of complex object. Default is enabled._ |
 | [[/images/property.jpg]] | `ClientRectangle` | __ |
-| [[/images/property.jpg]] | `ClipToClientRect` | _If true, rendering of GraphicObject is clipped inside client rectangle_ |
+| [[/images/property.jpg]] | `ClipToClientRect` | _If true, rendering of Widget is clipped inside client rectangle_ |
 | [[/images/property.jpg]] | `ContextCommands` | __ |
 | [[/images/property.jpg]] | `CornerRadius` | _to get rounded corners_ |
 | [[/images/property.jpg]] | `DataSource` | _Seek first logical tree upward if logicalParent is set, or seek graphic tree for a not null dataSource that will be active for all descendants having dataSource=null_ |
 | [[/images/property.jpg]] | `Fit` | _Helper property used to set width and height to fit in one call_ |
 | [[/images/property.jpg]] | `Focusable` | _Indicate that this object may received focus or not, if not focusable all the descendants are affected._ |
-| [[/images/property.jpg]] | `Font` | _Font being used in many controls, it is defined in the base GraphicObject class._ |
+| [[/images/property.jpg]] | `Font` | _Font being used in many controls, it is defined in the base Widget class._ |
 | [[/images/property.jpg]] | `Foreground` | _Foreground fill of the control, usage may be different among derived controls_ |
 | [[/images/property.jpg]] | `HasFocus` | _True when this control has the focus, only one control per interface may have it._ |
 | [[/images/property.jpg]] | `Height` | _Height of this control, by default inherited from parent. May have special values such as Stretched or Fit. It may be proportionnal or absolute._ |
@@ -63,7 +63,7 @@ public class GraphicObject : ILayoutable, IValueChange
 | [[/images/property.jpg]] | `MaximumSize` | _Maximum width and height for this control, unlimited if null._ |
 | [[/images/property.jpg]] | `MinimumSize` | _Minimal width and height for this control_ |
 | [[/images/property.jpg]] | `MouseRepeat` | _true if holding mouse button down should trigger multiple click events_ |
-| [[/images/property.jpg]] | `Name` | _Name is used in binding to reference other GraphicObjects inside the graphic tree and by template controls to find special element in their template implementation such as a container or a group to put children in._ |
+| [[/images/property.jpg]] | `Name` | _Name is used in binding to reference other Widgets inside the graphic tree and by template controls to find special element in their template implementation such as a container or a group to put children in._ |
 | [[/images/property.jpg]] | `Parent` | _Parent in the graphic tree, used for rendering and layouting_ |
 | [[/images/property.jpg]] | `RegisteredLayoutings` | __ |
 | [[/images/property.jpg]] | `Style` | _Style key to use for this control_ |
@@ -81,13 +81,13 @@ public class GraphicObject : ILayoutable, IValueChange
 | [[/images/method.jpg]] | `void checkHoverWidget(MouseMoveEventArgs e)` | __ |
 | [[/images/method.jpg]] | `void ChildrenLayoutingConstraints(ref LayoutingType layoutType)` | _By default in groups, LayoutingType.ArrangeChildren is reset_ |
 | [[/images/method.jpg]] | `void ClippingRegistration()` | _Register old and new slot for clipping_ |
-| [[/images/method.jpg]] | `bool Contains(GraphicObject goToFind)` | __ |
+| [[/images/method.jpg]] | `bool Contains(Widget goToFind)` | __ |
 | [[/images/method.jpg]] | `Rectangle ContextCoordinates(Rectangle r)` | __ |
 | [[/images/method.jpg]] | `void Dispose()` | __ |
-| [[/images/method.jpg]] | `GraphicObject FindByName(string nameToFind)` | __ |
+| [[/images/method.jpg]] | `Widget FindByName(string nameToFind)` | __ |
 | [[/images/method.jpg]] | `Rectangle getSlot()` | __ |
 | [[/images/method.jpg]] | `void Initialize()` | _Initialize this Graphic object instance by setting style and default values and loading template if required_ |
-| [[/images/method.jpg]] | `bool IsOrIsInside(GraphicObject go)` | _return true if this is contained inside go_ |
+| [[/images/method.jpg]] | `bool IsOrIsInside(Widget go)` | _return true if this is contained inside go_ |
 | [[/images/method.jpg]] | `void loadDefaultValues()` | _Loads the default values from XML attributes default_ |
 | [[/images/method.jpg]] | `bool MouseIsIn(Point m)` | __ |
 | [[/images/method.jpg]] | `void NotifyValueChanged(string MemberName, object _value)` | _Helper function to raise the value changed event_ |

@@ -9,7 +9,7 @@ control to add between children of a Stack to allow them to be resized with the 
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - `Splitter`
 #### Syntax
 

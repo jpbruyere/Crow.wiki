@@ -9,7 +9,7 @@ Base class for all templated widget
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - [`PrivateContainer`](Crow.PrivateContainer)
       - `TemplatedControl`
         - [`CheckBox`](Crow.CheckBox)
@@ -39,7 +39,7 @@ public class TemplatedControl : PrivateContainer
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `Widget FindByName(string nameToFind)` | _override search method from GraphicObject to prevent searching inside template_ |
+| [[/images/method.jpg]] | `Widget FindByName(string nameToFind)` | _override search method from Widget to prevent searching inside template_ |
 | [[/images/method.jpg]] | `void Initialize()` | _Initialize this Graphic object instance by setting style and default values and loading template if required_ |
 #### Events
 

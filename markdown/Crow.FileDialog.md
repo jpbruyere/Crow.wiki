@@ -9,7 +9,7 @@ templated control for selecting files
 #### Inheritance Hierarchy
 
 - [`ILayoutable`](Crow.ILayoutable)
-  - [`GraphicObject`](Crow.GraphicObject)
+  - [`Widget`](Crow.Widget)
     - [`Group`](Crow.Group)
       - [`ILayoutable`](Crow.ILayoutable)
         - [`Widget`](Crow.Widget)

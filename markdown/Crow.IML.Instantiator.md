@@ -38,7 +38,7 @@ public class Instantiator
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
 | [[/images/method.jpg]] | `Instantiator CreateFromImlFragment(Interface _iface, string fragment)` | _Create a new instantiator from IML fragment provided directely as a string_ |
-| [[/images/method.jpg]] | `Widget CreateInstance()` | _Creates a new instance of the GraphicObject compiled in the instantiator_ |
+| [[/images/method.jpg]] | `Widget CreateInstance()` | _Creates a new instance of the Widget compiled in the instantiator_ |
 | [[/images/method.jpg]] | `T CreateInstance< T >()` | _Creates a new instance of T compiled in the instantiator and bind it the an interface_ |
 #### Events
 

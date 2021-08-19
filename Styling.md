@@ -1,43 +1,65 @@
-### Introduction.
-Styles are an easy way to set default values for your controls. Changing the look of you application is easy as embedding another style file.
+### Internals
 
-Style files accept **property** and **event** list(s) for one or multiple **target class(es)**. Their are loaded at the **startup** of the application and **compiled** for a particular **style key** only after a **first instantiation** of that class.
+Style files accept **property** and **event** list(s) for one or multiple **target class(es)** or target **Style names**. Their are loaded at the **startup** of the application and **compiled** for a particular **style key** only after a **first instantiation** of that class.
+
+Styling may be split among several .style files, if several occurence of the same property for the same class or style name is found, only the first last is kept.
 
 Styles are defined in **embedded** resources **text files** ending with the **`.style`** extension.
 All resources having **resource id** finishing with the **`.style`** extension are loaded.
+
+
 
 Styling statements may target a **class** or all the controls having their [Style](Style) property equal to a **style name**. The target is called the **style key**.
 
 Styling for a single **style key** may be split among multiple `.style` files, and the same member for that **key** may appear multiple times. Multiple **style keys** may also be defined in a single file.
 
-The **Crow assembly** and the **entry assembly** (application **exe**) are searched for styles. Those defined in the **entry assembly** has the priority, and inside the same assembly, only the first occurrence of the pair **StyleKey/Property** is kept.
+The **Crow assembly** and the **entry assembly** (application **exe**) are searched for styles, as well as those having the **CrowAttribute** assembly attribute.
+
+```csharp
+[assembly: Crow.Crow ]//tels that this assembly has styling, widgets or resources.
+```
 
 ### Syntax
 ##### Definition
+
+```csharp
     StyleKey[, StyleKey...]{
-        MemberName = expression;
+        MemberName = "expression";
         ...;
     }
-
+```
 StyleKey may be any valid string not including ',' and '{'  and white chars.
-Multiple StyleKeys are separated with a comma.
+Multiple StyleKeys are separated with a comma. Stylekey may be a widget class, or a custom id that will be used for the Style property of the widgets.
 
-Member names are any valid c# property name.
-Expression could be any of the notations accepted in **XML**.
+##### Example
+    CheckBox, RadioButton, StyleName1 {
+        Focusable = "true";
+        Height = "Fit";
+        Background = "Red";
+    }
+
+Member names may be any valid c# property name and expression could be any of the notations accepted in **IML** enclosed in "".
 
 * value type
 * binding 
 * Event handler
 * Inline delegates
 
-Expression must end with a '**;**', and all opening curly brace should have its closing correspondant.
+Expression must end with a '**;**'. 
 
-Expression are not enclosed quotes or double quotes, their are delimited by the equal sign and the semicolon.
-##### Example
-    CheckBox, RadioButton {
-        Focusable = true;
-        Height = Fit;
+##### Constants
+Properties that are not inside brackets are replacement constants. They may be used once defined in any member value.
+```csharp
+    MyConstant = "Blue";
+    PressedColor = "Red";
+    Label {
+        Foreground = "${MyConstant}";
+        MouseDown = "{Foreground=$PressedColor}}";
     }
+```
+The replacement string is done on xml parsing, so the constant may be anything inside the "".
+If a constant is defined multiple times, only the last one is kept.
+
 #### Style Key
 Style key's are case sensitive.
 
@@ -58,13 +80,6 @@ To make a new style for a bunch of labels sharing the same config, You may than 
 <Label Text="normal label"/>
 <Label Style="BlueLabel" Text="this one will surely be blue"/>
 ```
-
-**Style key** may also be omitted inside the style file, and it may than contain only properties:
-
-    MemberName = expression;
-    ...;
-
-In this case, the **resource id** is used as the **Style Key**.
 
 #### Members
 Valid members include public **properties** (having a **Set** accessor) and **Events**. Their are case sensitive.

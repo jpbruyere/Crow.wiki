@@ -56,9 +56,9 @@ public class Interface : ILayoutable, IValueChange
 | [[/images/method.jpg]] | `void ClearDragImage()` | __ |
 | [[/images/method.jpg]] | `void ClearInterface()` | _Remove all Graphic objects from top container_ |
 | [[/images/method.jpg]] | `Rectangle ContextCoordinates(Rectangle r)` | __ |
-| [[/images/method.jpg]] | `Widget CreateInstance(string path)` | _Create an instance of a GraphicObject linked to this interface but not added to the GraphicTree_ |
+| [[/images/method.jpg]] | `Widget CreateInstance(string path)` | _Create an instance of a Widget linked to this interface but not added to the GraphicTree_ |
 | [[/images/method.jpg]] | `Instantiator CreateITorFromIMLFragment(string imlFragment)` | _Create an instantiator bound to this interface from the IML fragment_ |
-| [[/images/method.jpg]] | `Widget CreateTemplateInstance(string path, Type declaringType)` | _Create an instance of a GraphicObject linked to this interface but not added to the GraphicTree_ |
+| [[/images/method.jpg]] | `Widget CreateTemplateInstance(string path, Type declaringType)` | _Create an instance of a Widget linked to this interface but not added to the GraphicTree_ |
 | [[/images/method.jpg]] | `void DeleteWidget(Widget g)` | _Set visible state of widget to false and delete if from the graphic tree_ |
 | [[/images/method.jpg]] | `void Dispose()` | __ |
 | [[/images/method.jpg]] | `void EnqueueForRepaint(Widget g)` | _Enqueue Graphic object for Repaint, DrawingQueue is locked because GraphObj's property Set methods could trigger an update from another thread Once in that queue, that means that the layouting of obj and childs have succeed, the next step when dequeued will be clipping registration_ |
@@ -70,7 +70,7 @@ public class Interface : ILayoutable, IValueChange
 | [[/images/method.jpg]] | `Stream GetTemplateStreamFromPath(string path, Type declaringType)` | _get template stream from path providing the declaring type for which this template is loaded. If not found in entry assembly, the assembly where the type is defined will be searched_ |
 | [[/images/method.jpg]] | `void Init()` | __ |
 | [[/images/method.jpg]] | `bool IsKeyDown(Key key)` | __ |
-| [[/images/method.jpg]] | `Widget Load(string path)` | _Create an instance of a GraphicObject and add it to the GraphicTree of this Interface_ |
+| [[/images/method.jpg]] | `Widget Load(string path)` | _Create an instance of a Widget and add it to the GraphicTree of this Interface_ |
 | [[/images/method.jpg]] | `void LoaderInvoker(object instance)` | __ |
 | [[/images/method.jpg]] | `Widget LoadIMLFragment(string imlFragment)` | _Add the content of the IML fragment to the graphic tree of this interface_ |
 | [[/images/method.jpg]] | `void NotifyValueChanged(string MemberName, object _value)` | __ |
