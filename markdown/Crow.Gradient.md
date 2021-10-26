@@ -7,13 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - [`TemplatedGroup`](Crow.TemplatedGroup)
-          - [`Fill`](Crow.Fill)
-            - `Gradient`
+- `Gradient`
 #### Syntax
 
 ```csharp
@@ -23,7 +17,7 @@ public class Gradient : Fill
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` Gradient (Gradient.Type _type)` | __
+| [[/images/method.jpg]] | ` Gradient (Type _type)` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,7 +27,7 @@ public class Gradient : Fill
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
 | [[/images/method.jpg]] | `object Parse(string s)` | __ |
-| [[/images/method.jpg]] | `void SetAsSource(Context ctx, Rectangle bounds=default(Rectangle))` | _set content of fill as source for drawing operations on the backend context_ |
+| [[/images/method.jpg]] | `void SetAsSource(Interface iFace, Context ctx, Rectangle bounds=default(Rectangle))` | _set content of fill as source for drawing operations on the backend context_ |
 #### Events
 
 | :white_large_square: | name | description |

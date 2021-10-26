@@ -7,8 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- `Exception`
-  - `ParserException`
+- `ParserException`
 #### Syntax
 
 ```csharp

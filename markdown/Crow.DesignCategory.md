@@ -7,9 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - `Attribute`
-    - `DesignCategory`
+- `DesignCategory`
 #### Syntax
 
 ```csharp

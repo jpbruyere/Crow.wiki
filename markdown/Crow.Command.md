@@ -1,4 +1,4 @@
-helper class to bind in one step icon, caption, action, and validity tests to a controls 
+Base abstract class for commands with an execute method. 
 
 
 
@@ -8,33 +8,36 @@ helper class to bind in one step icon, caption, action, and validity tests to a 
 
 #### Inheritance Hierarchy
 
-- [`IValueChange`](Crow.IValueChange)
-  - `Command`
+- `Command`
+  - [`ToggleCommand`](Crow.ToggleCommand)
 #### Syntax
 
 ```csharp
-public class Command : IValueChange
+public class Command : CommandBase
 ```
 #### Constructors
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` Command (Action _executeAction)` | _Initializes a new instance of Command with the action pass as argument._
+| [[/images/method.jpg]] | ` Command ()` | __
+| [[/images/method.jpg]] | ` Command (string caption, string icon=null, bool _canExecute=true)` | __
+| [[/images/method.jpg]] | ` Command (ICommandHost _host, string caption, string icon, KeyBinding _keyBinding=null, bool _canExecute=true)` | __
+| [[/images/method.jpg]] | ` Command (ICommandHost _host, string caption, string icon, KeyBinding _keyBinding=null, Binding< bool > _canExecuteBinding=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `CanExecute` | _if true, action defined in this command may be executed,_ |
-| [[/images/property.jpg]] | `Caption` | _label to display in the bound control_ |
-| [[/images/property.jpg]] | `Icon` | _Icon to display in the bound control_ |
+| [[/images/property.jpg]] | `CanExecute` | _if true, command may be executed,_ |
+| [[/images/property.jpg]] | `HasCanExecuteBinding` | __ |
+| [[/images/property.jpg]] | `HasKeyBinding` | __ |
+| [[/images/property.jpg]] | `KeyBinding` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void Execute()` | _trigger the execution of the command_ |
-| [[/images/method.jpg]] | `void NotifyValueChanged(string MemberName, object _value)` | __ |
+| [[/images/method.jpg]] | `void Dispose()` | __ |
+| [[/images/method.jpg]] | `void Execute(object sender=null)` | _trigger the execution of the command_ |
 #### Events
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/event.jpg]] | `ValueChanged` | __ |

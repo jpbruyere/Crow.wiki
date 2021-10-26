@@ -1,54 +1,58 @@
-The basic hello world for crow application.
-- [Prerequisites](#prerequisites)
-- [The minimal C.R.O.W. application](the-minimal-C.R.O.W.-application)
+# The classic hello world
 
-##  Prerequisites
-- basic knowledge of c#
-- correct installation of crow and required native libraries.
-
+First, ensure [everything is ready](Install) to start developping.
 ## The minimal C.R.O.W. application
 
-The [**Interface**](Crow.Interface) class is the crow application base class, it controls inputs (keyboard, mouse, ....) and rendering. This class is thread safe, so that a single application may use multiple Interfaces. It uses the IDisposable pattern.
-
-```csharp
-using (Interface app = new Interface ()) {
-	app.Run ();
-}
+Create a new empty C# project and add the [Crow NuGet package](https://www.nuget.org/packages/Crow).
+```bash
+mkdir helloworld
+cd helloworld
+dotnet new console
+dotnet add package Crow --prerelease
+```
+The resulting `.csproj` file should look something like this:
+```xml
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Crow" Version="0.9.7-beta"/>
+  </ItemGroup>
+</Project>
 ```
 
-When instance, the rendering thread is created and live until the Interface is disposed. 
-
-First, create a new Empty C# project and add the [Crow.OpenTK NuGet package](https://www.nuget.org/packages/Crow.OpenTK).
-The `CrowWindow` class derive from `OpenTKGameWindow`, so the minimal app is a lot like what it could be for OpenTK:
+The [**Interface**](Crow.Interface) class is the crow application base class, it controls inputs (keyboard, mouse, ....) and rendering.
 
 ```csharp
-namespace Tutorials
-{
-	class HelloWorld : Interface
-	{
-		static void Main (string[] args) {
-			using (Interface app = new Interface ()) {
-				app.Initialized += (sender, e) => (sender as Interface).Load ("#HelloWorld.helloworld.crow").DataSource = sender;
-				app.Run ();
-			}
-		}
-	}
-}
+static void Main(string[] args) {
+  using (Interface app = new Interface ()) {
+    app.Initialized += (sender, e)
+      => app.LoadIMLFragment (@"<Label Text='Hello World' />");
+    app.Run ();
+  }
 ```
-#### Display a simple text
-At this point, you have a working Crow Application. To add your first Label, override the `OnLoad` Method of the `CrowWindow`:
+At this point, you have a working Crow Application loading a simple `Label`.
+
+Usualy, the main application class will be derived from the `Interface` class:
+
 ```csharp
-protected override void OnLoad (EventArgs e)
-{
-    base.OnLoad (e);
-    AddWidget (new Label (CurrentInterface) { Text = "Hello World" });
+class MyApplication : Interface	{
+  static void Main (string[] args) {
+    using (MyApplication app = new MyApplication ())
+      app.Run ();
+```
+Then, instead of using the `Initialized` event to load ui components, you may override the `OnInitialized` Method of the `Interface`:
+```csharp
+protected override void OnInitialized () {
+  base.OnInitialized (e);//the base method just raises the event.
+  LoadIMLFragment (@"<Label Text='Hello World' />");
 }
 ```
-When instantiating new widgets from code, you **must** provide the [**Interface**](Crow.Interface) to bind to. Crow allows multiple threaded interfaces inside a single application, a default one is created for convenience and is accessible through the `CurrentInterface` property of the `CrowWindow`.
+Ui components may be also directly instantiated in code instead of using IML, target `Interface` must be specified on manual widget creation:
+```csharp
+AddWidget (new Label (this) { Text = "Hello World" });
+```
 
-That's it, now run the program.
-
-[Source](../blob/master/Tests/Tutorials/T1_HelloWorld.cs)
-
-
- 
+[Source](../blob/master/Tests/Tutorials/HelloWorld.cs)

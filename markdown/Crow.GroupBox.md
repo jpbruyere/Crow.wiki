@@ -8,12 +8,7 @@ templated container accepting one child
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - [`TemplatedContainer`](Crow.TemplatedContainer)
-          - `GroupBox`
+- `GroupBox`
 #### Syntax
 
 ```csharp

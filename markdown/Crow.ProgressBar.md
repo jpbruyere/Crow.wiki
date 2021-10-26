@@ -1,3 +1,4 @@
+Templated numeric control for displaying a progress indicator 
 
 
 
@@ -7,12 +8,7 @@
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - [`NumericControl`](Crow.NumericControl)
-          - `ProgressBar`
+- `ProgressBar`
 #### Syntax
 
 ```csharp
@@ -22,11 +18,12 @@ public class ProgressBar : NumericControl
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` ProgressBar (Interface iface)` | __
+| [[/images/method.jpg]] | ` ProgressBar (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
+| [[/images/property.jpg]] | `Orientation` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

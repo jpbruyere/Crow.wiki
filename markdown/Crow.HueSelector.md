@@ -7,10 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`ColorSelector`](Crow.ColorSelector)
-      - `HueSelector`
+- `HueSelector`
 #### Syntax
 
 ```csharp
@@ -32,7 +29,6 @@ public class HueSelector : ColorSelector
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
 | [[/images/method.jpg]] | `void OnLayoutChanges(LayoutingType layoutType)` | _trigger dependant sizing component update_ |
-| [[/images/method.jpg]] | `void Paint(ref Context ctx)` | _Chained painting routine on the parent context of the actual cached version of the widget_ |
 #### Events
 
 | :white_large_square: | name | description |

@@ -8,12 +8,11 @@ Defines the event arguments for KeyPress events. Instances of this class are cac
 
 #### Inheritance Hierarchy
 
-- `EventArgs`
-  - `KeyPressEventArgs`
+- `KeyPressEventArgs`
 #### Syntax
 
 ```csharp
-public class KeyPressEventArgs
+public class KeyPressEventArgs : CrowEventArgs
 ```
 #### Constructors
 

@@ -1,7 +1,7 @@
 base class for new containers that will use templates. 
 
 
-TemplatedControl's **must** provide a widget of the [`Container`](Container) class named **_'Content'_** inside their template tree 
+TemplatedControl's **must** provide a widget of the [`Container`](Container) class named **_'Content'_** inside their template tree
 
 
 **namespace**:  `Crow`
@@ -9,17 +9,12 @@ TemplatedControl's **must** provide a widget of the [`Container`](Container) cla
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - `TemplatedContainer`
-          - [`Button`](Crow.Button)
-          - [`Expandable`](Crow.Expandable)
-          - [`GroupBox`](Crow.GroupBox)
-          - [`Popper`](Crow.Popper)
-          - [`TabItem`](Crow.TabItem)
-          - [`Window`](Crow.Window)
+- `TemplatedContainer`
+  - [`Button`](Crow.Button)
+  - [`Expandable`](Crow.Expandable)
+  - [`GroupBox`](Crow.GroupBox)
+  - [`Popper`](Crow.Popper)
+  - [`Window`](Crow.Window)
 #### Syntax
 
 ```csharp
@@ -29,7 +24,7 @@ public class TemplatedContainer : TemplatedControl
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` TemplatedContainer (Interface iface)` | __
+| [[/images/method.jpg]] | ` TemplatedContainer (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -42,6 +37,7 @@ public class TemplatedContainer : TemplatedControl
 | --- | --- | --- |
 | [[/images/method.jpg]] | `bool Contains(Widget goToFind)` | __ |
 | [[/images/method.jpg]] | `Widget FindByName(string nameToFind)` | __ |
+| [[/images/method.jpg]] | `T FindByType< T >()` | __ |
 #### Events
 
 | :white_large_square: | name | description |

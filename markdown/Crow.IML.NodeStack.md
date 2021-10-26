@@ -7,8 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- `Stack< Node >`
-  - `NodeStack`
+- `NodeStack`
 #### Syntax
 
 ```csharp
@@ -18,7 +17,6 @@ public class NodeStack
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` NodeStack ()` | __
 #### Properties
 
 | :white_large_square: | name | description |

@@ -8,11 +8,9 @@ simple squarred rgb color selector
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - `ColorSelector`
-      - [`HueSelector`](Crow.HueSelector)
-      - [`SaturationValueSelector`](Crow.SaturationValueSelector)
+- `ColorSelector`
+  - [`HueSelector`](Crow.HueSelector)
+  - [`SaturationValueSelector`](Crow.SaturationValueSelector)
 #### Syntax
 
 ```csharp
@@ -22,7 +20,7 @@ public class ColorSelector : Widget
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` ColorSelector (Interface iface)` | __
+| [[/images/method.jpg]] | ` ColorSelector (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -31,7 +29,7 @@ public class ColorSelector : Widget
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void onMouseDown(object sender, MouseButtonEventArgs e)` | __ |
+| [[/images/method.jpg]] | `void onMouseDown(object sender, MouseButtonEventArgs e)` | _Default mouse button press method. The `MouseDown` event is raised from withing it._ |
 | [[/images/method.jpg]] | `void onMouseMove(object sender, MouseMoveEventArgs e)` | __ |
 #### Events
 

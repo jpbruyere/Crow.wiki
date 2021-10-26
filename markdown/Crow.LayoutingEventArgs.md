@@ -1,3 +1,4 @@
+Event argument for layouting events. 
 
 
 
@@ -7,8 +8,7 @@
 
 #### Inheritance Hierarchy
 
-- `EventArgs`
-  - `LayoutingEventArgs`
+- `LayoutingEventArgs`
 #### Syntax
 
 ```csharp
@@ -18,7 +18,7 @@ public class LayoutingEventArgs
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` LayoutingEventArgs (LayoutingType _layoutType)` | __
+| [[/images/method.jpg]] | ` LayoutingEventArgs (LayoutingType _layoutType)` | _Create a new instance of LayoutingEventArgs._
 #### Properties
 
 | :white_large_square: | name | description |

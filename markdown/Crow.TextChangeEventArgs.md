@@ -1,3 +1,4 @@
+Occurs in the TextBox widget when the text has changed. 
 
 
 
@@ -7,8 +8,7 @@
 
 #### Inheritance Hierarchy
 
-- `EventArgs`
-  - `TextChangeEventArgs`
+- `TextChangeEventArgs`
 #### Syntax
 
 ```csharp
@@ -18,7 +18,7 @@ public class TextChangeEventArgs
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` TextChangeEventArgs (string _newValue)` | __
+| [[/images/method.jpg]] | ` TextChangeEventArgs (TextChange _newValue)` | __
 #### Properties
 
 | :white_large_square: | name | description |

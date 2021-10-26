@@ -8,9 +8,8 @@ Node address is a list of nodes from root to leaf defining a unique node
 
 #### Inheritance Hierarchy
 
-- `List< Node >`
-  - `NodeAddress`
-    - [`NamedNodeAddress`](Crow.IML.NamedNodeAddress)
+- `NodeAddress`
+  - [`NamedNodeAddress`](Crow.IML.NamedNodeAddress)
 #### Syntax
 
 ```csharp

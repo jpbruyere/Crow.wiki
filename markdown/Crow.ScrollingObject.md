@@ -8,9 +8,7 @@ generic class to build scrolling control in both directions
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - `ScrollingObject`
+- `ScrollingObject`
 #### Syntax
 
 ```csharp
@@ -20,7 +18,7 @@ public class ScrollingObject : Widget
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` ScrollingObject (Interface iface)` | __
+| [[/images/method.jpg]] | ` ScrollingObject (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |

@@ -7,8 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- `EventArgs`
-  - `ScrollingEventArgs`
+- `ScrollingEventArgs`
 #### Syntax
 
 ```csharp

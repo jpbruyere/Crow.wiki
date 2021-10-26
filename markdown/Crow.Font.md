@@ -33,7 +33,7 @@ public class Font
 | --- | --- | --- |
 | [[/images/method.jpg]] | `implicit operator Font(string s)` | __ |
 | [[/images/method.jpg]] | `implicit operator string(Font c)` | __ |
-| [[/images/method.jpg]] | `object Parse(string s)` | __ |
+| [[/images/method.jpg]] | `Font Parse(string s)` | __ |
 | [[/images/method.jpg]] | `string ToString()` | __ |
 #### Events
 

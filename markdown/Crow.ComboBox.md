@@ -8,13 +8,7 @@ templated control for selecting value in a pop up list
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - [`TemplatedGroup`](Crow.TemplatedGroup)
-          - [`ListBox`](Crow.ListBox)
-            - `ComboBox`
+- `ComboBox`
 #### Syntax
 
 ```csharp
@@ -24,7 +18,7 @@ public class ComboBox : ListBox
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` ComboBox (Interface iface)` | __
+| [[/images/method.jpg]] | ` ComboBox (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |

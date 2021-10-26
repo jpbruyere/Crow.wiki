@@ -7,15 +7,10 @@
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - `NumericControl`
-          - [`ProgressBar`](Crow.ProgressBar)
-          - [`ScrollBar`](Crow.ScrollBar)
-          - [`Slider`](Crow.Slider)
-          - [`Spinner`](Crow.Spinner)
+- `NumericControl`
+  - [`ProgressBar`](Crow.ProgressBar)
+  - [`Slider`](Crow.Slider)
+  - [`Spinner`](Crow.Spinner)
 #### Syntax
 
 ```csharp
@@ -25,7 +20,7 @@ public class NumericControl : TemplatedControl
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` NumericControl (Interface iface)` | __
+| [[/images/method.jpg]] | ` NumericControl (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |

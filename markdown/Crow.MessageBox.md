@@ -7,13 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - [`TemplatedContainer`](Crow.TemplatedContainer)
-          - [`Window`](Crow.Window)
-            - `MessageBox`
+- `MessageBox`
 #### Syntax
 
 ```csharp
@@ -23,7 +17,7 @@ public class MessageBox : Window
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MessageBox (Interface iface)` | __
+| [[/images/method.jpg]] | ` MessageBox (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |

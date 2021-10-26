@@ -8,12 +8,10 @@ simple container accepting one child
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - `Container`
-        - [`Border`](Crow.Border)
-        - [`Scroller`](Crow.Scroller)
+- `Container`
+  - [`Border`](Crow.Border)
+  - [`ListItem`](Crow.ListItem)
+  - [`Scroller`](Crow.Scroller)
 #### Syntax
 
 ```csharp
@@ -23,7 +21,7 @@ public class Container : PrivateContainer
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` Container (Interface iface)` | __
+| [[/images/method.jpg]] | ` Container (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |

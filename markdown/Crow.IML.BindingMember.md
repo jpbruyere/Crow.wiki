@@ -5,7 +5,7 @@ Valid tokens in binding expression:
 * '../' => 1 level up in graphic tree
 * './' or '/' => template root level
 * '.Name1.Name2' current level properties
-* 'name.prop' named descendant in graphic tree, search with 'FindByName' method of Widget 
+* 'name.prop' named descendant in graphic tree, search with 'FindByName' method of Widget
 
 
 
@@ -38,7 +38,7 @@ public class BindingMember
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
 | [[/images/method.jpg]] | `void emitGetProperty(ILGenerator il, System.Reflection.Emit.Label cancel)` | _Emit the MSIL instructions to get the target property of the binding expression_ |
-| [[/images/method.jpg]] | `void emitGetTarget(ILGenerator il, System.Reflection.Emit.Label cancel)` | _Emits the MSIL instructions to get the target of the binding expression_ |
+| [[/images/method.jpg]] | `void emitGetTarget(ILGenerator il, System.Reflection.Emit.Label cancel, NodeAddress currentNode=null)` | _Emits the MSIL instructions to get the target of the binding expression_ |
 | [[/images/method.jpg]] | `void emitSetProperty(ILGenerator il)` | _Emit the MSIL instructions to set the target property of the binding expression_ |
 #### Events
 

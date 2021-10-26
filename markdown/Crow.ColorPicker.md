@@ -8,11 +8,7 @@ templated color selector control
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - `ColorPicker`
+- `ColorPicker`
 #### Syntax
 
 ```csharp
@@ -22,24 +18,18 @@ public class ColorPicker : TemplatedControl
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` ColorPicker (Interface iface)` | __
+| [[/images/method.jpg]] | ` ColorPicker (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `A` | __ |
-| [[/images/property.jpg]] | `B` | __ |
-| [[/images/property.jpg]] | `G` | __ |
-| [[/images/property.jpg]] | `H` | __ |
-| [[/images/property.jpg]] | `R` | __ |
-| [[/images/property.jpg]] | `S` | __ |
-| [[/images/property.jpg]] | `SelectedColor` | __ |
-| [[/images/property.jpg]] | `SelectedRawColor` | __ |
-| [[/images/property.jpg]] | `V` | __ |
+| [[/images/property.jpg]] | `AvailableColors` | __ |
+| [[/images/property.jpg]] | `CurrentColor` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
+| [[/images/method.jpg]] | `void onSelectedItemChanged(object sender, SelectionChangeEventArgs e)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

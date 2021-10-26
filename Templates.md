@@ -1,4 +1,4 @@
-A Template splits the internals of a control and its graphical representation. Control's internals are program in **c#** and its templates in [**IML**](interface-markup-language), the declarative interface language of **CROW**.
+A Template splits the internals of a control and its graphical representation. Control's internals are programed in **c#** and its templates in [**IML**](interface-markup-language), the declarative interface language of **CROW**.
 
 [TemplatedControl](Crow.TemplatedControl) class is the base for all templated controls and is derived from [PrivateContainer](Crow.PrivateContaner). The single child of the private container is the root of the template's graphic tree. It is not accessible for binding nore name searching from outside of it, but binding from inside is allowed.
 
@@ -39,13 +39,6 @@ Each templated control **should** provide a **default template**, if not, it **m
 
 ##### Exemple: _resource ID of default template for the `Crow.Button` class embedded as a resource._
 > **`Crow.Button.template`**
-
-Default templates are search **recursively** once at the startup of the application in the following locations and only the first occurence will be kept:
-
-1. application executable directory
-2. crow configuration directory (userdir/.config/crow/defaultTemplates)
-3. embedded ressources in entry assembly
-4. embedded ressources in crow assembly
 
 ### Binding template's properties
 Binding to TemplatedControl top level properties from inside the template is simplified with the special syntax **`{./property}`**, (_see below how the foreground of the border inside the groupbox template receives its value from the template root._)

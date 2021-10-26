@@ -7,8 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- `EventArgs`
-  - `ListChangedEventArg`
+- `ListChangedEventArg`
 #### Syntax
 
 ```csharp

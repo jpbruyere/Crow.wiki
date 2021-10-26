@@ -7,8 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- `EventArgs`
-  - `SelectionChangeEventArgs`
+- `SelectionChangeEventArgs`
 #### Syntax
 
 ```csharp

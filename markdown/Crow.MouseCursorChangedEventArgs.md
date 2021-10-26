@@ -1,3 +1,4 @@
+Occurs when the mouse cursor changes. 
 
 
 
@@ -7,8 +8,7 @@
 
 #### Inheritance Hierarchy
 
-- `EventArgs`
-  - `MouseCursorChangedEventArgs`
+- `MouseCursorChangedEventArgs`
 #### Syntax
 
 ```csharp

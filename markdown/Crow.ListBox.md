@@ -7,13 +7,8 @@
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - [`TemplatedGroup`](Crow.TemplatedGroup)
-          - `ListBox`
-            - [`ComboBox`](Crow.ComboBox)
+- `ListBox`
+  - [`ComboBox`](Crow.ComboBox)
 #### Syntax
 
 ```csharp
@@ -23,7 +18,7 @@ public class ListBox : TemplatedGroup
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` ListBox (Interface iface)` | __
+| [[/images/method.jpg]] | ` ListBox (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |

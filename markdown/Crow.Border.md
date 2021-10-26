@@ -8,11 +8,7 @@ simple container with border
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`Container`](Crow.Container)
-        - `Border`
+- `Border`
 #### Syntax
 
 ```csharp
@@ -22,14 +18,13 @@ public class Border : Container
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` Border (Interface iface)` | __
+| [[/images/method.jpg]] | ` Border (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
 | [[/images/property.jpg]] | `BorderStyle` | _allow 3d border effects_ |
 | [[/images/property.jpg]] | `BorderWidth` | _border width in pixels_ |
-| [[/images/property.jpg]] | `ClientRectangle` | __ |
 | [[/images/property.jpg]] | `RaisedColor` | _use to define the colors of the 3d border_ |
 | [[/images/property.jpg]] | `SunkenColor` | _use to define the colors of the 3d border_ |
 #### Methods

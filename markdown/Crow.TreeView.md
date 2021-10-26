@@ -1,3 +1,4 @@
+Treeview expect expandable child (or not) if their are expandable, some functions and events are added 
 
 
 
@@ -7,12 +8,7 @@
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - [`TemplatedGroup`](Crow.TemplatedGroup)
-          - `TreeView`
+- `TreeView`
 #### Syntax
 
 ```csharp
@@ -22,18 +18,16 @@ public class TreeView : TemplatedGroup
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` TreeView (Interface iface)` | __
+| [[/images/method.jpg]] | ` TreeView (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
 | [[/images/property.jpg]] | `IsRoot` | __ |
-| [[/images/property.jpg]] | `SelectedItem` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void ExpandAll()` | __ |
 #### Events
 
 | :white_large_square: | name | description |

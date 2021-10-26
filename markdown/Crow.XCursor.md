@@ -26,6 +26,7 @@ public class XCursor
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
+| [[/images/method.jpg]] | `Glfw.CustomCursor Create(Interface iface, MouseCursor mc)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

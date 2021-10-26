@@ -31,8 +31,9 @@ public class Fill
 | --- | --- | --- |
 | [[/images/method.jpg]] | `implicit operator Color(Fill c)` | __ |
 | [[/images/method.jpg]] | `implicit operator Fill(Color c)` | __ |
-| [[/images/method.jpg]] | `object Parse(string s)` | __ |
-| [[/images/method.jpg]] | `void SetAsSource(Context ctx, Rectangle bounds=default(Rectangle))` | _set content of fill as source for drawing operations on the backend context_ |
+| [[/images/method.jpg]] | `implicit operator Fill(Colors c)` | __ |
+| [[/images/method.jpg]] | `Fill Parse(string s)` | __ |
+| [[/images/method.jpg]] | `void SetAsSource(Interface iFace, Context ctx, Rectangle bounds=default(Rectangle))` | _set content of fill as source for drawing operations on the backend context_ |
 #### Events
 
 | :white_large_square: | name | description |

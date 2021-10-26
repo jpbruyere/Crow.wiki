@@ -25,7 +25,7 @@ public class XCursorFile
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `XCursorFile Load(string path)` | __ |
+| [[/images/method.jpg]] | `XCursorFile Load(Interface iFace, string path)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

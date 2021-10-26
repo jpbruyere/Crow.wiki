@@ -8,35 +8,26 @@ templeted numeric control
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - [`NumericControl`](Crow.NumericControl)
-          - `ScrollBar`
+- `ScrollBar`
 #### Syntax
 
 ```csharp
-public class ScrollBar : NumericControl
+public class ScrollBar : Slider
 ```
 #### Constructors
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` ScrollBar (Interface iface)` | __
+| [[/images/method.jpg]] | ` ScrollBar (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `CursorSize` | __ |
-| [[/images/property.jpg]] | `Orientation` | __ |
+| [[/images/property.jpg]] | `CursorRatio` | _Ratio of CusorSize / CursorContainerSize, -1 if not in use._ |
 #### Methods
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void onScrollBack(object sender, MouseButtonEventArgs e)` | __ |
-| [[/images/method.jpg]] | `void onScrollForth(object sender, MouseButtonEventArgs e)` | __ |
-| [[/images/method.jpg]] | `void onSliderValueChange(object sender, ValueChangeEventArgs e)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

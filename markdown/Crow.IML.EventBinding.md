@@ -7,8 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- [`BindingDefinition`](Crow.IML.BindingDefinition)
-  - `EventBinding`
+- `EventBinding`
 #### Syntax
 
 ```csharp

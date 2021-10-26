@@ -1,3 +1,4 @@
+Raised when the current data source of a widget has changed. 
 
 
 
@@ -7,13 +8,7 @@
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - `Attribute`
-    - [`DesignCategory`](Crow.DesignCategory)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - [`TemplatedContainer`](Crow.TemplatedContainer)
-          - `EventArgs`
-            - `DataSourceChangeEventArgs`
+- `DataSourceChangeEventArgs`
 #### Syntax
 
 ```csharp

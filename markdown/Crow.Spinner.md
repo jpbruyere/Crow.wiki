@@ -8,12 +8,7 @@ templated control for selecting a numeric value by clicking on up and down butto
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - [`NumericControl`](Crow.NumericControl)
-          - `Spinner`
+- `Spinner`
 #### Syntax
 
 ```csharp
@@ -23,7 +18,7 @@ public class Spinner : NumericControl
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` Spinner (Interface iface)` | __
+| [[/images/method.jpg]] | ` Spinner (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |

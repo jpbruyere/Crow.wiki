@@ -8,16 +8,7 @@ templated control for selecting files
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`Group`](Crow.Group)
-      - [`ILayoutable`](Crow.ILayoutable)
-        - [`Widget`](Crow.Widget)
-          - [`PrivateContainer`](Crow.PrivateContainer)
-            - [`TemplatedControl`](Crow.TemplatedControl)
-              - [`TemplatedContainer`](Crow.TemplatedContainer)
-                - [`Window`](Crow.Window)
-                  - `FileDialog`
+- `FileDialog`
 #### Syntax
 
 ```csharp
@@ -32,6 +23,8 @@ public class FileDialog : Window
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
+| [[/images/property.jpg]] | `CMDCancel` | __ |
+| [[/images/property.jpg]] | `CMDOk` | __ |
 | [[/images/property.jpg]] | `CurrentDirectory` | __ |
 | [[/images/property.jpg]] | `SearchPattern` | __ |
 | [[/images/property.jpg]] | `SelectedDirectory` | __ |

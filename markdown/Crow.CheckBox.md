@@ -8,11 +8,7 @@ templated checkbox control
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - `CheckBox`
+- `CheckBox`
 #### Syntax
 
 ```csharp
@@ -22,7 +18,7 @@ public class CheckBox : TemplatedControl
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` CheckBox (Interface iface)` | __
+| [[/images/method.jpg]] | ` CheckBox (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -32,7 +28,7 @@ public class CheckBox : TemplatedControl
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void onMouseDown(object sender, MouseButtonEventArgs e)` | __ |
+| [[/images/method.jpg]] | `void onMouseClick(object sender, MouseButtonEventArgs e)` | _Default mouse click method. A click is a press and release without mouving combination._ |
 #### Events
 
 | :white_large_square: | name | description |

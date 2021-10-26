@@ -7,8 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- `Exception`
-  - `InstantiatorException`
+- `InstantiatorException`
 #### Syntax
 
 ```csharp

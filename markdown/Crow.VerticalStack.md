@@ -8,11 +8,8 @@ group control stacking its children vertically
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`Group`](Crow.Group)
-      - [`GenericStack`](Crow.GenericStack)
-        - `VerticalStack`
+- `VerticalStack`
+  - [`Table`](Crow.Table)
 #### Syntax
 
 ```csharp
@@ -22,7 +19,7 @@ public class VerticalStack : GenericStack
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` VerticalStack (Interface iface)` | __
+| [[/images/method.jpg]] | ` VerticalStack (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |

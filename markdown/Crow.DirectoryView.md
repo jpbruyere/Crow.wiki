@@ -8,11 +8,7 @@ templated directory viewer
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - `DirectoryView`
+- `DirectoryView`
 #### Syntax
 
 ```csharp
@@ -22,7 +18,7 @@ public class DirectoryView : TemplatedControl
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` DirectoryView (Interface iface)` | __
+| [[/images/method.jpg]] | ` DirectoryView (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |

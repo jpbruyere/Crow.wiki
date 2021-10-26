@@ -7,13 +7,8 @@
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - [`TemplatedGroup`](Crow.TemplatedGroup)
-          - `Menu`
-            - [`MenuItem`](Crow.MenuItem)
+- `Menu`
+  - [`MenuItem`](Crow.MenuItem)
 #### Syntax
 
 ```csharp

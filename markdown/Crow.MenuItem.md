@@ -7,13 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - [`TemplatedGroup`](Crow.TemplatedGroup)
-          - [`Menu`](Crow.Menu)
-            - `MenuItem`
+- `MenuItem`
 #### Syntax
 
 ```csharp
@@ -41,7 +35,7 @@ public class MenuItem : Menu
 | --- | --- | --- |
 | [[/images/method.jpg]] | `void AddItem(Widget g)` | __ |
 | [[/images/method.jpg]] | `bool MouseIsIn(Point m)` | __ |
-| [[/images/method.jpg]] | `void onMouseClick(object sender, MouseButtonEventArgs e)` | __ |
+| [[/images/method.jpg]] | `void onMouseClick(object sender, MouseButtonEventArgs e)` | _Default mouse click method. A click is a press and release without mouving combination._ |
 | [[/images/method.jpg]] | `void onMouseEnter(object sender, MouseMoveEventArgs e)` | __ |
 | [[/images/method.jpg]] | `void onMouseLeave(object sender, MouseMoveEventArgs e)` | __ |
 #### Events

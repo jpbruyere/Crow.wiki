@@ -1,3 +1,4 @@
+Bistate templated control. Several occurences in one Group constrol will allow only one checked RadioButton, other are automatically disabled. 
 
 
 
@@ -7,11 +8,7 @@
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - `RadioButton`
+- `RadioButton`
 #### Syntax
 
 ```csharp
@@ -21,7 +18,7 @@ public class RadioButton : TemplatedControl
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` RadioButton (Interface iface)` | __
+| [[/images/method.jpg]] | ` RadioButton (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -31,7 +28,7 @@ public class RadioButton : TemplatedControl
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void onMouseDown(object sender, MouseButtonEventArgs e)` | __ |
+| [[/images/method.jpg]] | `void onMouseDown(object sender, MouseButtonEventArgs e)` | _Default mouse button press method. The `MouseDown` event is raised from withing it._ |
 #### Events
 
 | :white_large_square: | name | description |

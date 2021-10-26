@@ -7,13 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - [`TemplatedControl`](Crow.TemplatedControl)
-        - [`NumericControl`](Crow.NumericControl)
-          - [`Slider`](Crow.Slider)
-            - `GraduatedSlider`
+- `GraduatedSlider`
 #### Syntax
 
 ```csharp
@@ -23,7 +17,7 @@ public class GraduatedSlider : Slider
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` GraduatedSlider (Interface iface)` | __
+| [[/images/method.jpg]] | ` GraduatedSlider (Interface iface, string style=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |

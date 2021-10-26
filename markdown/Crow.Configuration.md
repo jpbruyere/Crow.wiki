@@ -28,10 +28,12 @@ public class Configuration
 | :white_large_square: | prototype | description
 | --- | --- | --- |
 | [[/images/method.jpg]] | ` Configuration (string path, Stream defaultConf=null)` | __
+| [[/images/method.jpg]] | ` Configuration (Stream defaultConf=null)` | _Create readonly configuration_
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
+| [[/images/property.jpg]] | `AppConfigPath` | __ |
 | [[/images/property.jpg]] | `Global` | __ |
 | [[/images/property.jpg]] | `Names` | __ |
 #### Methods
@@ -39,8 +41,10 @@ public class Configuration
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
 | [[/images/method.jpg]] | `T Get< T >(string key)` | _retrive the value of the configuration key given in parameter_ |
+| [[/images/method.jpg]] | `T Get< T >(string key, T defaultValue)` | _retrive the value of the configuration key given in parameter_ |
 | [[/images/method.jpg]] | `void Save()` | __ |
 | [[/images/method.jpg]] | `void Set< T >(string key, T value)` | _store the value of the configuration key given in parameter_ |
+| [[/images/method.jpg]] | `bool TryGet< T >(string key, out T result)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

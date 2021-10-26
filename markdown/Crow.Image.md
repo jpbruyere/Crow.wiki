@@ -8,13 +8,11 @@ Base widget to display an image. Accepts bitmaps and SVGs.
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - `Image`
+- `Image`
 #### Syntax
 
 ```csharp
-public class Image : Widget
+public class Image : Scalable
 ```
 #### Constructors
 
@@ -36,6 +34,7 @@ public class Image : Widget
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
 | [[/images/method.jpg]] | `void LoadImage(string path)` | __ |
+| [[/images/method.jpg]] | `int measureRawSize(LayoutingType lt)` | _return size of content + margins_ |
 #### Events
 
 | :white_large_square: | name | description |

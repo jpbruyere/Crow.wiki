@@ -1,7 +1,5 @@
-Defines the event data for MouseDevice.Move events. 
 
 
-Do not cache instances of this type outside their event handler. If necessary, you can clone an instance using the `MouseMoveEventArgs(MouseMoveEventArgs)` constructor. 
 
 
 **namespace**:  `Crow`
@@ -9,9 +7,7 @@ Do not cache instances of this type outside their event handler. If necessary, y
 
 #### Inheritance Hierarchy
 
-- `EventArgs`
-  - [`MouseEventArgs`](Crow.MouseEventArgs)
-    - `MouseMoveEventArgs`
+- `MouseMoveEventArgs`
 #### Syntax
 
 ```csharp
@@ -21,15 +17,12 @@ public class MouseMoveEventArgs : MouseEventArgs
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MouseMoveEventArgs ()` | _Constructs a new `MouseMoveEventArgs` instance._
-| [[/images/method.jpg]] | ` MouseMoveEventArgs (int x, int y, int xDelta, int yDelta)` | _Constructs a new `MouseMoveEventArgs` instance._
-| [[/images/method.jpg]] | ` MouseMoveEventArgs (MouseMoveEventArgs args)` | _Constructs a new `MouseMoveEventArgs` instance._
+| [[/images/method.jpg]] | ` MouseMoveEventArgs ()` | __
+| [[/images/method.jpg]] | ` MouseMoveEventArgs (int x, int y, int xDelta, int yDelta)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `XDelta` | _Gets the change in X position produced by this event._ |
-| [[/images/property.jpg]] | `YDelta` | _Gets the change in Y position produced by this event._ |
 #### Methods
 
 | :white_large_square: | prototype | description |

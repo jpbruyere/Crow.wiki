@@ -7,8 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- `Dictionary< string, object >`
-  - `Style`
+- `Style`
 #### Syntax
 
 ```csharp

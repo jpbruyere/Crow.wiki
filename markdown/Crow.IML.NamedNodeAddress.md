@@ -7,9 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- `List< Node >`
-  - [`NodeAddress`](Crow.IML.NodeAddress)
-    - `NamedNodeAddress`
+- `NamedNodeAddress`
 #### Syntax
 
 ```csharp

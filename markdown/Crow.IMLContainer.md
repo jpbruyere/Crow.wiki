@@ -7,10 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- [`ILayoutable`](Crow.ILayoutable)
-  - [`Widget`](Crow.Widget)
-    - [`PrivateContainer`](Crow.PrivateContainer)
-      - `IMLContainer`
+- `IMLContainer`
 #### Syntax
 
 ```csharp

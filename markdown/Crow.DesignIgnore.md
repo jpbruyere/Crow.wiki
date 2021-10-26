@@ -7,8 +7,7 @@
 
 #### Inheritance Hierarchy
 
-- `Attribute`
-  - `DesignIgnore`
+- `DesignIgnore`
 #### Syntax
 
 ```csharp
