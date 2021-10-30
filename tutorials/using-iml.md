@@ -3,7 +3,7 @@ In this tutorial, we will load widgets in our application using the [IML](interf
 ### The IML file creation
 IML files are made of regular XML. Create a new empty file called `test.crow`. The **.crow** file extension is a convention, not mandatory.
 
-The root element of a crow file may be any objec derived from the [Widget](Crow.Widget) class. Let's start declaring a simple [Window](Crow.Window):
+The root element of a crow file may be any object derived from the [Widget](Crow.Widget) class. Let's start declaring a simple [Window](Crow.Window):
 ```xml
 <Window Height="400" Width="50%" Caption="My first Window"/>
 ```
@@ -18,7 +18,7 @@ The [Window](Crow.Window) class is a container so you may had a single child to 
   <Label Text="Hello World"/>
 </Window>
 ```
-The [Interface](Crow.Interface) class has several method to load IML files or iml fragments (simple im string not contained in a file).
+The [Interface](Crow.Interface) class has several method to load IML files or iml fragments (simple iml string not contained in a file).
 Loading the resulting interface is done by calling:
 ```csharp
 Load ("test.crow")
