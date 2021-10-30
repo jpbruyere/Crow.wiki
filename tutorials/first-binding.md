@@ -29,13 +29,13 @@ NotifyValueChanged ("Message", "this is the new message content");
 ```
 This notification is usualy donne in the property setter:
 ```csharp
-  public string Message {
-    get => message;
-	  set {
-      message = value;
-	    NotifyValueChanged ("Message", message);
-	  }
+public string Message {
+  get => message;
+  set {
+    message = value;
+    NotifyValueChanged ("Message", message);
   }
+}
 ```
 You may also notify changes to the IML component without actually creating the property. This is called `property less bindings`.
 
@@ -46,23 +46,19 @@ If the class that you want to use as binding provider has not implemented the `I
 The typical implementation for value change is has follow, the only requirement is the `ValueChange event`, but it's common to add helper method to ease notification:
 
 ```csharp
-public abstract class CommandBase : IValueChange
-{
-	#region IValueChange implementation
+public abstract class CommandBase : IValueChange {
 	public event EventHandler<ValueChangeEventArgs> ValueChanged;
-	public virtual void NotifyValueChanged(string MemberName, object _value)
-	{
+	public virtual void NotifyValueChanged(string MemberName, object _value) {
 		ValueChanged.Raise(this, new ValueChangeEventArgs(MemberName, _value));
 	}
-	#endregion
 ```
 You may also use the `CallerMemberName` attribute of the `System.Runtime.CompilerServices`so that the member name in the notify call well be set automatically by the compiler:
 ```csharp
-public void NotifyValueChanged (object _value, [CallerMemberName] string caller = null)
-{
-	NotifyValueChanged (caller, _value);
+public void NotifyValueChanged (object _value, [CallerMemberName] string caller = null) {
+  NotifyValueChanged (caller, _value);
 }
-//the when you are in a property and wand to notify it's change, you may call the notify method with only the value argument, but only if the member name is the same as the property your're in
+```
+The when you are in a property and wand to notify it's change, you may call the notify method with only the value argument, but only if the member name is the same as the property your're in
 ```csharp
 public bool Status {
   get => status;
@@ -71,5 +67,41 @@ public bool Status {
     NotifyValueChanged ("status");
   }
 }
+```
+### Default Values
 
+It's usual to have lots of common controls having same property values, repeating all those settings in IML would be fastidius. That why **crow** implement two ways to set default and recurent values.
 
+#### The default attribute
+Each time you define a new crow property, you may decorate it with the [Default] attribute.
+
+```csharp
+[DefaultValue (true)]
+public bool Status {
+  get => status;
+  set {
+    status = value;
+    NotifyValueChanged ("status");
+  }
+}
+```
+### The style system.
+All the embedded files in assemblies ending with the `.style` extension will be loaded for styling. There you may declare global propertie per widget type, or use special `style` name that you will set in the `Style` property of your control:
+
+for example, to define that all the labels must have their width set to `Fit`:
+```
+Label {
+  Width="Fit";
+}
+```
+And if you want a bunch of labels that will have their background of a special color without setting it everywhere in IML, you may declare a special style:
+```
+MyCustomLabel {
+  Background="Jet";
+}
+```
+And then in your `IML`, use the `Style` property:
+```xml
+<Label Style="MyCustomLabel" Text="{Message}"/>
+```
+Styles and themes may be used to change ui apparence very simply.

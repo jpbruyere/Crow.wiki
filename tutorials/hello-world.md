@@ -54,3 +54,4 @@ Ui components may be also directly instantiated in code instead of using IML, ta
 ```csharp
 AddWidget (new Label (this) { Text = "Hello World" });
 ```
+[Source](../blob/master/Samples/HelloWorld/main.cs)
