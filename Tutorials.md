@@ -2,4 +2,5 @@
 |---|---|
 | [Hello World](hello-world) | Your first application. |
 | [Using IML](using-iml) | Introduction to the [Interface Markup Language](interface-markup-language) for instantiating new widgets. |
+| [First binding](first-binding) | Introduction to the [binding  system](The-binding-system) of crow. |
 | [New widgets](Creating-new-widgets) | The basis for creating new widgets. |
