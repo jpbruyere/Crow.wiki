@@ -27,4 +27,8 @@ cd vcpkg
 
 vcpkg install glfw3:x64-window cairo:x64-window librsvg:x64-window
 ```
-You may then set the `NATIVE_DLL_SEARCH_DIRECTORIES` environment variable accordingly.
+You may then put those dll in a directory given with the command (in c#):
+```csharp
+System.AppContext.GetData("NATIVE_DLL_SEARCH_DIRECTORIES")
+```
+For other way to resolve native dll, check [microsoft doc](https://docs.microsoft.com/en-us/dotnet/core/dependency-loading/default-probing).
