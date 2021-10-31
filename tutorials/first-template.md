@@ -68,7 +68,7 @@ Error, **crow** is searching for the default template wich should be an embedded
 ```
 (Note that the template tag must have at least one widget, or it crow will still search for the default one)
 
-In the [first-binding] tutorial, we lear about linking to the `DataSource`. Here we have to link to another control in the graphic tree. Templates binding has a special syntax to allow binding from inside at any level with the semantic: "`./templateMember`", and dont formget the `{}` as for all binding expressions.
+In the [first binding tutorial](first-binding), we learn about linking to the `DataSource`. Here we have to link to another control in the graphic tree. Templates binding has a special syntax to allow binding from inside at any level with the same semantic: "`./templateMember`", and dont forget the `{}` as for all binding expressions.
 ```xml
 <MyNumericControl Minimum="0" Maximum="100" Value="50">
   <Template>
