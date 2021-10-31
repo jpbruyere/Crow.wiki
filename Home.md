@@ -6,7 +6,8 @@
   </a>
 </p>
 
- [Installation](Installation)
+[Installation](Install)
+
 Follow the [Tutorials](Tutorials) for a quick introduction.
 
 #### Features
