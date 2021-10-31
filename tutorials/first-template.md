@@ -136,4 +136,4 @@ To make thinks more visual, we could use the [Gauge](Crow.Gauge) class of **crow
 ```
 
 [Source](../blob/master/Samples/common/src/MyNumericControl.cs)
-[IML](../blob/master/Samples/common/ui/Interfaces/Totorials/myNumericControlTest.crow)
+[IML](../blob/master/Samples/common/ui/Interfaces/Tutorials/myNumericControlTest.crow)

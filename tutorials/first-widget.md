@@ -78,4 +78,4 @@ But, because your TestWidget is the only widget on the interface, mouse will nev
 </Container>
 ```
 [Source](../blob/master/Samples/common/src/TestWidget.cs)
-[IML](../blob/master/Samples/common/ui/Interfaces/Totorials/testWidget.crow)
+[IML](../blob/master/Samples/common/ui/Interfaces/Tutorials/testWidget.crow)
