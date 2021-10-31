@@ -1,6 +1,6 @@
 A Template splits the internals of a control and its graphical representation. Control's internals are programed in **c#** and its templates in [**IML**](interface-markup-language), the declarative interface language of **CROW**.
 
-[TemplatedControl](Crow.TemplatedControl) class is the base for all templated controls and is derived from [PrivateContainer](Crow.PrivateContaner). The single child of the private container is the root of the template's graphic tree. It is not accessible for binding nore name searching from outside of it, but binding from inside is allowed.
+[TemplatedControl](Crow.TemplatedControl) class is the base for all templated controls and is derived from [PrivateContainer](Crow.PrivateContainer). The single child of the private container is the root of the template's graphic tree. It is not accessible for binding nore name searching from outside of it, but binding from inside is allowed.
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/wiki/jpbruyere/Crow/svg/template-tree.svg">

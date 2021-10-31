@@ -1,8 +1,8 @@
 **C.R.O.W.** is a [widget toolkit](https://en.wikipedia.org/wiki/Widget_toolkit) and rendering engine developed in **C#**. It features a declarative interface language called [IML](interface-markup-language) for **Interface Markup Language** similar to [XAML](https://en.wikipedia.org/wiki/Extensible_Application_Markup_Language), a binding system for easy c# code linking, and styling and theming facilities.
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/jpbruyere/Crow/images/chess.png">
-    <img src="https://raw.githubusercontent.com/jpbruyere/Crow/images/chess.png">
+  <a href="https://github.com/jpbruyere/Crow/blob/master/Images/chess.png">
+    <img src="https://github.com/jpbruyere/Crow/blob/master/Images/chess.png">
   </a>
 </p>
 

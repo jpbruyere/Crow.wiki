@@ -48,7 +48,7 @@ public int Level
 	get { return level; }
 	set {
 		if (level == value)
-			return;		
+			return;
 		level = value;
 		NotifyValueChanged ("Level", level);
 	}
@@ -91,8 +91,8 @@ That's it, you have a brand new graphical object ready for production, so let's 
 protected override void OnLoad (EventArgs e)
 {
 	base.OnLoad (e);
-	
-	AddWidget (new SimpleGauge (CurrentInterface) 
+
+	AddWidget (new SimpleGauge (CurrentInterface)
 	{
 		Level = 40,
 		Width = 30, Height = "50%",
