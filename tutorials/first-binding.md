@@ -21,8 +21,10 @@ This simple expression will try to find the requested member in the current `Dat
 ```csharp
 Load ("test.crow").DataSource = this;
 ```
+`DataSource` once set at one level, is accessible to all the descendants, except if you set the `RootDataLevel` property of the widget to `true`.
+
 This is ok for constant value, but what if you want to track value changes. In crow, classes that will act as data provider should implement the `IValueChange` interface.
-The `Interface` class already implement this interface, so you may notify changes by calling:
+The `Interface` class already implement it, so you may notify changes by calling:
 
 ```csharp
 NotifyValueChanged ("Message", "this is the new message content");
@@ -41,9 +43,9 @@ You may also notify changes to the IML component without actually creating the p
 
 As soon as a binding is expressed in IML, the binding system will listen to changes with that name.
 
-If the class that you want to use as binding provider has not implemented the `IValueChange` interface, the initila value of the target member will be load on startup but not change will be noticed.
+If the class that you want to use as binding provider has not implemented the `IValueChange` interface, the initial value of the target member will be load on startup but no change will be noticed.
 
-The typical implementation for value change is has follow, the only requirement is the `ValueChange event`, but it's common to add helper method to ease notification:
+The typical implementation for value change is has follow, the only requirement is the `ValueChange event`, but it's common to add helper method to ease notifications:
 
 ```csharp
 public abstract class CommandBase : IValueChange {
@@ -52,13 +54,13 @@ public abstract class CommandBase : IValueChange {
 		ValueChanged.Raise(this, new ValueChangeEventArgs(MemberName, _value));
 	}
 ```
-You may also use the `CallerMemberName` attribute of the `System.Runtime.CompilerServices`so that the member name in the notify call well be set automatically by the compiler:
+You may also use the `CallerMemberName` attribute of the `System.Runtime.CompilerServices` so that the member name in the notify call will be set automatically by the compiler:
 ```csharp
 public void NotifyValueChanged (object _value, [CallerMemberName] string caller = null) {
   NotifyValueChanged (caller, _value);
 }
 ```
-The when you are in a property and wand to notify it's change, you may call the notify method with only the value argument, but only if the member name is the same as the property your're in
+The when you are in a property and wand to notify its change, you may call the notify method with only the value argument, but only if the member name is the same as the property your're in
 ```csharp
 public bool Status {
   get => status;

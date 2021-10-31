@@ -1,67 +1,77 @@
-### Internals
-
-Style files accept **property** and **event** list(s) for one or multiple **target class(es)** or target **Style names**. Their are loaded at the **startup** of the application and **compiled** for a particular **style key** only after a **first instantiation** of that class.
-
-Styling may be split among several .style files, if several occurence of the same property for the same class or style name is found, only the first last is kept.
-
-Styles are defined in **embedded** resources **text files** ending with the **`.style`** extension.
-All resources having **resource id** finishing with the **`.style`** extension are loaded.
-
-
-
-Styling statements may target a **class** or all the controls having their [Style](Style) property equal to a **style name**. The target is called the **style key**.
-
-Styling for a single **style key** may be split among multiple `.style` files, and the same member for that **key** may appear multiple times. Multiple **style keys** may also be defined in a single file.
-
-The **Crow assembly** and the **entry assembly** (application **exe**) are searched for styles, as well as those having the **CrowAttribute** assembly attribute.
-
+Styling allows you to define default properties values for all ui component as well as style class to quicky set the same value for a bunch of controls.
+##### Syntax
 ```csharp
-[assembly: Crow.Crow ]//tels that this assembly has styling, widgets or resources.
+StyleKey[, StyleKey...]{
+    MemberName = "expression";
+    ...;
+}
 ```
-
-### Syntax
-##### Definition
-
+##### example for all the Labels and the TextBox
 ```csharp
-    StyleKey[, StyleKey...]{
-        MemberName = "expression";
-        ...;
-    }
+
+Label, TextBox {
+    Width = "Fit";
+    Text = "Default Text";
+}
 ```
+You may also define custom `style` applicable to any widgets:
+```xml
+<Label Style="MyLabelStyle"/>
+```
+Then in the style file you set the property for your custom style:
+```csharp
+MyLabelStyle {
+    Width = "60";
+    TextAlignment = "Right";
+    Background = "DarkGrey";
+}
+```
+**Style names** (widget or custom styles) are case sensitive. They may appear multiple times in different style files, and the defined properties for each will be combined. If a property is present multiple times for the same style name, only the **first** will be kept.
+
+Any embeded resource with `.style` extension in the entry assembly will be loaded on startup, so you may override default style defined in the crow assembly easily.
+
+After the **entry assembly**, the [Interface](Crow.Interface) has a static `CrowAssemblyNames` property which is a string array of simple assembly names to load at startup.
+```csharp
+static void Main (string [] args) {
+    Interface.CrowAssemblyNames = {"ControlLibrary"};
+    using (VkChess app = new VkChess ())
+        app.Run ();
+}
+```
+All those assemblies will be scaned for style file prior the final loading of the crow assembly `default.style`
+
 StyleKey may be any valid string not including ',' and '{'  and white chars.
 Multiple StyleKeys are separated with a comma. Stylekey may be a widget class, or a custom id that will be used for the Style property of the widgets.
 
 ##### Example
-    CheckBox, RadioButton, StyleName1 {
-        Focusable = "true";
-        Height = "Fit";
-        Background = "Red";
-    }
-
-Member names may be any valid c# property name and expression could be any of the notations accepted in **IML** enclosed in "".
-
+```csharp
+CheckBox, RadioButton, StyleName1 {
+    Focusable = "true";
+    Height = "Fit";
+    Background = "Red";
+}
+```
+Member names may be any valid `c#` property name and expression could be any of the notations accepted in **IML** enclosed in `""`.
 * value type
-* binding 
+* binding
 * Event handler
 * Inline delegates
 
-Expression must end with a '**;**'. 
+Expression must end with a "`;`".
 
-##### Constants
-Properties that are not inside brackets are replacement constants. They may be used once defined in any member value.
+# Constants
+Properties that are not inside brackets are **replacement constants**. They may be used once defined in any member value.
 ```csharp
-    MyConstant = "Blue";
-    PressedColor = "Red";
-    Label {
-        Foreground = "${MyConstant}";
-        MouseDown = "{Foreground=$PressedColor}}";
-    }
+MyConstant = "Blue";
+PressedColor = "Red";
+Label {
+    Foreground = "${MyConstant}";
+    MouseDown = "{Foreground=$PressedColor}}";
+}
 ```
 The replacement string is done on xml parsing, so the constant may be anything inside the "".
-If a constant is defined multiple times, only the last one is kept.
+If a constant is defined multiple times, only the **first** one is kept.
 
-#### Style Key
-Style key's are case sensitive.
 
 Styling informations are concatenated for a particular class, and the style for a property appearing multiple times with different **style key's** targeting the same class will be chosen in the following order:
 
@@ -69,7 +79,7 @@ Styling informations are concatenated for a particular class, and the style for 
 2. fully qualified class name (including namespace).
 3. Simple class name.
 
-##### Examples
+### Examples
 You may define a generic style targeting the **Label** class in all namespaces, and define another style for a Label class in a particular namespace. In the following example, the second one will have priority for the **Font** member, but both backgrounds will be **DimGray**:
 
     Label { Background = DimGray; Font = droid, 12; }
@@ -89,10 +99,6 @@ Valid members include public **properties** (having a **Set** accessor) and **Ev
 
 >So, to set the default sizing policy in a style, consider using `Width=Fit;Height=Fit` instead of `Fit=true`.
 
-#### Expressions
-
-
-##### Examples
-
+# Expressions
 
 For a complete example you may have a look to the [default style](https://github.com/jpbruyere/Crow/blob/master/Default.style) of Crow.
