@@ -1,4 +1,4 @@
-`IML`is a declarative language based on [XML](https://en.wikipedia.org/wiki/XML) for defining user interfaces.
+`IML` is a declarative language based on [XML](https://en.wikipedia.org/wiki/XML) for defining user interfaces.
 
 ```xml
 <HorizontalStack DataSource="{CurrentSolution}">
@@ -7,7 +7,7 @@
 		ItemTemplate="#CrowIDE.ui.ProjectTree.template"/>
 	<Splitter/>
 	<EditPane Data="{OpenedItems}" DataTest="Extension"
-		SelectedItem="{²SelectedItem}"	SelectedItemElement="{²SelectedItemElement}" 
+		SelectedItem="{²SelectedItem}"	SelectedItemElement="{²SelectedItemElement}"
 		ItemTemplate="#CrowIDE.ui.EditPaneItems.template"/>
 	<Splitter/>
 	<MembersView Width="30%" Background="DimGray"
@@ -16,9 +16,9 @@
 </HorizontalStack>
 ```
 
-`IML` files are compiled into a single dynamic method on their first load, further instantiations are done through [Instantiators](Crow.IML.Instantiator) that holds all the logic for parsing and compilation, this mechanic is transparent for normal uses.
+> _`IML` files are compiled into a single dynamic method on their first load, further instantiations are done through [Instantiators](Crow.IML.Instantiator) that holds all the logic for parsing and compilation, this mechanic is transparent for normal uses. This allows interface visuals to be modified by end user without changing the internals._
 
-### XML Elements
+# XML Elements
 
 XML elements may be any class derived from [Widget](Crow.Widget) plus several special tags:
 
@@ -34,14 +34,14 @@ Depending on the base class derived, an element may accept or not single or mult
 - [TemplatedContainer](Crow.TemplatedContainer): maximum 2 children, one graphic object and one Template tag.
 - [TemplatedGroup](Crow.TemplatedGroup): multiple children, a single template tag, and multiple ItemTemplate tags
 
-### XML Attributes
+# XML Attributes
 
 Attributes may be any of the **public properties or events** of the subclass of `Widget` used as element.
 
-Attribute values are converted automatically in the decalring type of the property. Overriding the `ToString`method and providing a `public static **Parse** ` method accepting 1 `string` as argument will control the process for special class or struct used as attribute and requesting a special syntax.
+Attribute values are converted automatically in the decalring type of the property. Overriding the `ToString` method and providing a `public static **Parse** ` method accepting 1 `string` as argument will control the process for special class or struct used as attribute and requesting a special syntax.
 
 ```csharp
-//implementation of string conversions in  the Size class
+//implementation of string conversions in the Size class
 public override string ToString()
 {
 	return string.Format("{0},{1}", Width, Height);
