@@ -17,9 +17,11 @@ Next, in your IML, this property may be accessed enclosed in `{}`:
 <Label Text="{Message}"/>
 ```
 This simple expression will try to find the requested member in the current `DataSource`. Usually, the top level datasource of IML is set on loading:
-
 ```csharp
-Load ("test.crow").DataSource = this;
+protected override void OnInitialized () {
+  base.OnInitialized ();//the base method just raises the Initilized event.
+  Load ("test.crow").DataSource = this;
+}
 ```
 `DataSource` once set at one level, is accessible to all the descendants, except if you set the `RootDataLevel` property of the widget to `true`.
 
@@ -60,7 +62,7 @@ public void NotifyValueChanged (object _value, [CallerMemberName] string caller 
   NotifyValueChanged (caller, _value);
 }
 ```
-The when you are in a property and wand to notify its change, you may call the notify method with only the value argument, but only if the member name is the same as the property your're in
+Then when you are in a property and wand to notify its change, you may call the notify method with only the value argument, but only if the member name is the same as the property your're in
 ```csharp
 public bool Status {
   get => status;
@@ -70,13 +72,10 @@ public bool Status {
   }
 }
 ```
-### Default Values
+**crow** implement two ways to set default and recurent values.
 
-It's usual to have lots of common controls having same property values, repeating all those settings in IML would be fastidius. That why **crow** implement two ways to set default and recurent values.
-
-#### The default attribute
+# The default attribute
 Each time you define a new crow property, you may decorate it with the [Default] attribute.
-
 ```csharp
 [DefaultValue (true)]
 public bool Status {
@@ -87,8 +86,8 @@ public bool Status {
   }
 }
 ```
-### The style system.
-All the embedded files in assemblies ending with the `.style` extension will be loaded for styling. There you may declare global propertie per widget type, or use special `style` name that you will set in the `Style` property of your control:
+# The style system
+All the embedded files in assemblies ending with the `.style` extension will be loaded for styling. There you may declare global properties per widget type, or use special `style` name that you will set in the `Style` property of your control:
 
 for example, to define that all the labels must have their width set to `Fit`:
 ```
@@ -106,4 +105,4 @@ And then in your `IML`, use the `Style` property:
 ```xml
 <Label Style="MyCustomLabel" Text="{Message}"/>
 ```
-Styles and themes may be used to change ui apparence very simply.
+Styles and themes may be used to change ui apparence very simply. See [Styling](Styling) page for more informations.

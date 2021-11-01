@@ -89,8 +89,7 @@ Let's try with an [HorizontalStack](Crow.HorizontalStack)
   </Template>
 </MyNumericControl>
 ```
-Great, but what if you want to edit those values. With the `NotifyValueChangedAuto` called, notifications will go from one control to the other indefinitely, except if we check first that we receive a different value.
-That why in **crow**, nearly all properties that neew 2 way binding with have an equality test first, and it's a good practice to always use it:
+Great, but what if you want to edit those values. With the `NotifyValueChangedAuto` called, notifications will go from one control to the other indefinitely, except if we check first that we receive a different value. That's why in **crow**, nearly all properties that need 2 way binding will have an equality test first, and it's a good practice to always do it:
 ```csharp
 public virtual double Value	{
     get => actualValue;

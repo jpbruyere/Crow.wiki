@@ -1,10 +1,10 @@
-## Introduction
+# Introduction
 
 The ability to bind graphic object's properties to some other values in a program is an important feature of modern toolkits. _For example, Microsoft Presentation Foundation use **Dependency properties** and **INotifyPropertyChanged** interface to allow this_.
 
 In **CROW**, bindings are realized through code injection of dynamic methods for event handler of the **ValueChanged** event of object if implemented. If **IValueChanged** interface is not implemented, dynamic updates will not be possible, but the the initial value of the origin of the binding will be set as value for the destination object member.
 
-## Binding definition
+# Binding definition
 
 Binding definition is done through serialization facilities. For example, in **XML**, bindings are defined using the accolades.
 

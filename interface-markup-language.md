@@ -36,18 +36,16 @@ Depending on the base class derived, an element may accept or not single or mult
 
 # XML Attributes
 
-Attributes may be any of the **public properties or events** of the subclass of `Widget` used as element.
+Attributes may be any of the **public properties or events** of the `Widget`.
 
-Attribute values are converted automatically in the decalring type of the property. Overriding the `ToString` method and providing a `public static **Parse** ` method accepting 1 `string` as argument will control the process for special class or struct used as attribute and requesting a special syntax.
-
+Attribute values are converted automatically in the decalring type of the property. Overriding the `ToString()` method and providing a `public static Parse(string str)` method will control the conversions. No conversion syntax exists in IML.
+##### exemple:
 ```csharp
 //implementation of string conversions in the Size class
-public override string ToString()
-{
-	return string.Format("{0},{1}", Width, Height);
-}
-public static Size Parse(string s)
-{
+public override string ToString() =>
+	string.Format("{0},{1}", Width, Height);
+
+public static Size Parse(string s) {
 	string[] d = s.Split(new char[] { ',' });
 	return d.Length == 1 ? new Size(int.Parse(d[0])) : new Size(
 		int.Parse(d[0]),
@@ -55,13 +53,11 @@ public static Size Parse(string s)
 }
 ```
 This will allow to read and write [Size](Crow.Size) attributes in IML with an integer pair separated with a comma.
-
 ```xml
 <Widget MinimumSize="50,50"/>
 ```
 
-
-Enum` value may be specified with their single name.
+Enum` values may be specified with their single name.
 
 ```xml
 <Widget HorizontalAlignment="Left"/>

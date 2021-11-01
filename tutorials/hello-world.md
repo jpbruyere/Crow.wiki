@@ -46,7 +46,7 @@ class MyApplication : Interface	{
 Then, instead of using the `Initialized` event to load ui components, you may override the `OnInitialized` Method of the `Interface`:
 ```csharp
 protected override void OnInitialized () {
-  base.OnInitialized (e);//the base method just raises the Initilized event.
+  base.OnInitialized ();//the base method just raises the Initilized event.
   LoadIMLFragment (@"<Label Text='Hello World' />");
 }
 ```

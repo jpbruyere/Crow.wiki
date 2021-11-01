@@ -28,7 +28,7 @@ MyLabelStyle {
 ```
 **Style names** (widget or custom styles) are case sensitive. They may appear multiple times in different style files, and the defined properties for each will be combined. If a property is present multiple times for the same style name, only the **first** will be kept.
 
-Any embeded resource with `.style` extension in the entry assembly will be loaded on startup, so you may override default style defined in the crow assembly easily.
+Any embeded resource with `.style` extension in the **entry assembly** will be loaded on startup, so you may override default style defined in the crow assembly easily.
 
 After the **entry assembly**, the [Interface](Crow.Interface) has a static `CrowAssemblyNames` property which is a string array of simple assembly names to load at startup.
 ```csharp
@@ -96,7 +96,6 @@ Valid members include public **properties** (having a **Set** accessor) and **Ev
 >**Remark:**
 >Some properties (like **Fit**) store value in other properties (Fit => set **Width** and **Height** to **Measure.Fit**). It's a good idea to avoid using those kind of properties in style files, because their would override other styling properties even if their are redefined with a more specific style key:
 >Imagine the default Label has the **Fit** property set to true in its default style, and you want a more specific style with fixed width to 150 for example, the **Fit** property style will reapply **Measure.Fit** value to Width and Height after having been set to 150 by the Width property style.
-
 >So, to set the default sizing policy in a style, consider using `Width=Fit;Height=Fit` instead of `Fit=true`.
 
 # Expressions
