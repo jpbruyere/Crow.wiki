@@ -2,10 +2,10 @@ In **crow** evert thing is template. Due to the high perfromance of the binding 
 
 When working with template, you have to divide your your analysis in two steps:
 
-- What functionnality my control should offer.
+- What functionality my control should offer.
 - What visual apparence should it have.
 
-The second being very flexible, due to the `onload` compilation of `IML`, if you decide not to embed your template into your assembly, the final used would have the possibility to completely rework the ui to better fits his needs, without modifying it's internal.
+The second being very flexible, due to the `onload` compilation of `IML`, if you decide not to embed your template into your assembly, the final user would have the possibility to completely rework the ui to better fits his needs, without modifying it's internal.
 
 ### Let's start with a simple example
 
@@ -16,49 +16,49 @@ We will create a simple numeric control, with:
 
 Typically those kind of control could be represented on screen in a lot of manner, so it's perfect four our example.
 To create the control, just derive your class from [TemplatedControl](Crow.TemplatedControl) class instead of Widget, and add the required properties for our example:
-Note that because the actual drawing will be perform by he controls inside the template, there's no need here to query for a redraw with a call `RegisterForRedraw ()`. Controls inside the template will be notified of changed thanks to the `IValueChange` interface.
-(Note that I had some bound check to make
+Note that because the actual drawing will be performed by the controls inside the template, there's no need here to query for a redraw with a call `RegisterForRedraw ()`. Controls inside the template will be notified of changed thanks to the `IValueChange` interface.
+(Note that I add some bound checks too)
 ```csharp
 public class MyNumericControl : TemplatedControl {
-		protected double actualValue, minValue, maxValue;
-		public double Minimum {
-			get => minValue;
-			set {
-				minValue = value;
-				if (Value < minValue)
-					Value = minValue;
-				NotifyValueChangedAuto (minValue);
-			}
-		}
-		public double Maximum {
-			get => maxValue;
-			set {
-				maxValue = value;
-				NotifyValueChangedAuto (maxValue);
+  protected double actualValue, minValue, maxValue;
+  public double Minimum {
+    get => minValue;
+    set {
+      minValue = value;
+      if (Value < minValue)
+        Value = minValue;
+      NotifyValueChangedAuto (minValue);
+    }
+  }
+  public double Maximum {
+    get => maxValue;
+    set {
+      maxValue = value;
+      NotifyValueChangedAuto (maxValue);
 
-				if (Value > maxValue)
-					Value = maxValue;
-			}
-		}
-		public virtual double Value	{
-			get => actualValue;
-			set	{
-				if (value < minValue)
-					actualValue = minValue;
-				else if (value > maxValue)
-					actualValue = maxValue;
-				else
-					actualValue = value;
-				NotifyValueChangedAuto (actualValue);
-			}
-		}
+      if (Value > maxValue)
+        Value = maxValue;
+    }
+  }
+  public virtual double Value	{
+    get => actualValue;
+    set	{
+      if (value < minValue)
+        actualValue = minValue;
+      else if (value > maxValue)
+        actualValue = maxValue;
+      else
+        actualValue = value;
+      NotifyValueChangedAuto (actualValue);
+    }
+  }
 
 ```
 Once your control is ready, it's time to test it in `IML`:
 ```xml
 <MyNumericControl/>
 ```
-Error, **crow** is searching for the default template wich should be an embedded with the full name of the class ending with the `template`extension. (`#MyNumericControl.MyNumericControl.template`). But no problem, you may still define an inline template in `IML` without actually creating the default one:
+But wait, **crow** is searching for the default template wich should be an embedded with the full name of the class ending with the `template`extension. (`#MyNumericControl.MyNumericControl.template`). But no problem, you may still define an inline template in `IML` without actually creating the default one:
 ```xml
 <MyNumericControl>
   <Template>
@@ -66,7 +66,7 @@ Error, **crow** is searching for the default template wich should be an embedded
   </Template>
 </MyNumericControl>
 ```
-(Note that the template tag must have at least one widget, or it crow will still search for the default one)
+(Note that the template tag must have at least one widget, or crow will still search for the default one)
 
 In the [first binding tutorial](first-binding), we learn about linking to the `DataSource`. Here we have to link to another control in the graphic tree. Templates binding has a special syntax to allow binding from inside at any level with the same semantic: "`./templateMember`", and dont forget the `{}` as for all binding expressions.
 ```xml
@@ -118,7 +118,7 @@ Make the same test for all 3 properties (min, max and value). And now you are re
   </Template>
 </MyNumericControl>
 ```
-To make thinks more visual, we could use the [Gauge](Crow.Gauge) class of **crow**. And because the `Gauge` control is not an editable one, no neew to make 2 way bindings to be notify of changes.
+To make things a bit more visual, we could use the [Gauge](Crow.Gauge) class of **crow**. And because the `Gauge` control is not an editable one, no neew to make 2 way bindings to be notify of changes.
 ```csharp
 <MyNumericControl Minimum="0" Maximum="100" Value="50">
   <Template>

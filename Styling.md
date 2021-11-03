@@ -66,7 +66,7 @@ MyConstant = "Blue";
 PressedColor = "Red";
 Label {
     Foreground = "${MyConstant}";
-    MouseDown = "{Foreground=$PressedColor}}";
+    MouseDown = "{Foreground=${PressedColor}}";
 }
 ```
 The replacement string is done on xml parsing, so the constant may be anything inside the "".
@@ -79,11 +79,11 @@ Styling informations are concatenated for a particular class, and the style for 
 2. fully qualified class name (including namespace).
 3. Simple class name.
 
-### Examples
+# Examples
 You may define a generic style targeting the **Label** class in all namespaces, and define another style for a Label class in a particular namespace. In the following example, the second one will have priority for the **Font** member, but both backgrounds will be **DimGray**:
 
     Label { Background = DimGray; Font = droid, 12; }
-    Crow.Label { Font = droid bold, 14; } 
+    Crow.Label { Font = droid bold, 14; }
 
 To make a new style for a bunch of labels sharing the same config, You may than add a **Style** attribute to your **XML** code, which will have priority on all other styling:
 ```xml
@@ -91,7 +91,7 @@ To make a new style for a bunch of labels sharing the same config, You may than 
 <Label Style="BlueLabel" Text="this one will surely be blue"/>
 ```
 
-#### Members
+# Members
 Valid members include public **properties** (having a **Set** accessor) and **Events**. Their are case sensitive.
 >**Remark:**
 >Some properties (like **Fit**) store value in other properties (Fit => set **Width** and **Height** to **Measure.Fit**). It's a good idea to avoid using those kind of properties in style files, because their would override other styling properties even if their are redefined with a more specific style key:

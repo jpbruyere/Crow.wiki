@@ -48,7 +48,7 @@ class MainWindow : CrowWindow , IValueChange
 		get { return _value; }
 		set {
 			if (_fps == value)
-				return;			
+				return;
 			_fps = value;
 			ValueChanged.Raise(this, new ValueChangeEventArgs ("Value", Value));
 		}

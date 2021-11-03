@@ -11,7 +11,7 @@ namespace TestWidget {
 ````
 (At this point, you may already test it.)
 
-Now, lets try to draw something. The bound of the drawing is give by `the ClientRectange` which is  local coordinate to the widget taking care of the `Margin` property. Override the `onDraw`method will give you the graphic context (gr) to emit draw commands.
+Now, lets try to draw something. The bound of the drawing is give by `the ClientRectange` which is  local coordinate to the widget taking care of the `Margin` property. Override the `onDraw` method will give you the graphic context (gr) to emit draw commands.
 ```csharp
 protected override void onDraw (Context gr)
 {
@@ -26,7 +26,7 @@ As you may notice, if you define no `margin` in your IML, the client rectangle w
 ```xml
 <TestWidget Background="DargGrey" Margin="10"/>
 ```
-The drawing context is a normal [Cairo](https://www.cairographics.org/tutorial/), follow this brief introduction if you are not used with it.
+The drawing context is a normal [Cairo](https://www.cairographics.org/tutorial/) one, follow this brief introduction if you are not used with it.
 
 Imagine now that you want your green color to change when the mouse pass over.
 First you have to add the [GLFW](https://www.glfw.org/) using, which handles mouse aund keybord inputs.
@@ -50,11 +50,11 @@ public virtual void onMouseLeave(object sender, MouseMoveEventArgs e) {
 ```
 But because, their is no binding involve in there, you must notice the interface to
 redraw this widget, there are three methods to ask for updating a windget:
-- RegisterForGraphicUpdate: this will trigger a full update with measuring and drawing.
-- RegisterForRedraw: this will not query a measure, only a full redraw of the content.
-- RegisterForRepaint: This will only ask for repainting the content without updating it. (only use in special cases)
+- `RegisterForGraphicUpdate`: this will trigger a full update with measuring and drawing.
+- `RegisterForRedraw`: this will not query a measure, only a full redraw of the content.
+- `RegisterForRepaint`: This will only ask for repainting the content without updating it. (only use in special cases)
 
-In our example, we only need to ask a redraw, so each time we change the color, we need to call:
+In our example, we only need to ask a redraw, so each time we change the color, we need to call `RegisterForRedraw()`:
 ```csharp
 public override void onMouseEnter(object sender, MouseMoveEventArgs e) {
   base.onMouseEnter (sender, e);

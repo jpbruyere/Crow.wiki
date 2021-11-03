@@ -17,11 +17,8 @@ The following graph will guide you to the right ancestor for your needs:
 
 For the purpose of this example, let's create a simple gauge that will display an integer value
 as a vertical bar between 0 and a maximum value.
-####  Prerequisites
-- [first crow application](first-application) tutorial.
-- basic understanding of the [Cairo API](https://cairographics.org/tutorial/)
 
-#### Creating the class
+# Creating the class
 You are free to choose your namespace, crow will search the control among all exported types of the entry assembly, and the [IML](interface-markup-language) language don't check namespaces.
 ```csharp
 using System;
@@ -38,7 +35,7 @@ namespace Tests
 ```
 We implement here the constructor accepting the [interface](Crow.Interface) as argument to be able to create this control from the **c#** source. If no constructor is provided, the compiler will create the default parameterless one that will allow us to instantiate the control from [IML](interface-markup-language). But if you choose to implement the interface constructor, you **must** implement also the parameterless one that will not be created automatically by the compiler in that case.
 
-#### Adding properties
+# Adding properties
 For simplicity, lets start with a simple gauge between fixed bounds (_from 0 to 100_), and let's create a **Level** property.
 
 ```csharp
@@ -61,7 +58,7 @@ There are three steps in the setting of a Crow property:
 2. Next, we handle what to do with the value, here we store it in a local variable.
 3. Finaly, we have to notify Crow of the value change with `NotifyValueChanged`. It is a helper function defined in [Widget](Crow.Widget) to trigger the ValueChanged events. The property name passed in parameter is **case sensitive**.
 
-#### Drawing
+# Drawing
 Now, let's draw our level on screen, for this, we override the `onDraw` method of [Widget](Crow.Widget):
 
 ```csharp
