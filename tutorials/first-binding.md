@@ -68,7 +68,7 @@ public bool Status {
   get => status;
   set {
     status = value;
-    NotifyValueChanged ("status");
+    NotifyValueChanged (status);
   }
 }
 ```
