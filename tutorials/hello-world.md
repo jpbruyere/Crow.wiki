@@ -3,12 +3,13 @@
 First, ensure [everything is ready](Install) to start developping.
 ## The minimal C.R.O.W. application
 
-Create a new empty C# project and add the [Crow NuGet package](https://www.nuget.org/packages/Crow).
+Create a new empty C# project and add the [Crow NuGet package](https://www.nuget.org/packages/Crow) and one [backend](https://www.nuget.org/packages/Crow.CairoBackend). For now, other backend than Cairo are experimental.
 ```bash
 mkdir helloworld
 cd helloworld
 dotnet new console
 dotnet add package Crow --prerelease
+dotnet add package Crow.CairoBackend --prerelease
 ```
 The resulting `.csproj` file should look something like this:
 ```xml
@@ -18,7 +19,8 @@ The resulting `.csproj` file should look something like this:
     <TargetFramework>netcoreapp3.1</TargetFramework>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Crow" Version="0.9.7-beta"/>
+    <PackageReference Include="Crow" Version="1.0.1-beta"/>
+    <PackageReference Include="Crow.CairoBackend" Version="1.0.1-beta" />
   </ItemGroup>
 </Project>
 ```
