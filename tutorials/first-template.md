@@ -58,7 +58,7 @@ Once your control is ready, it's time to test it in `IML`:
 ```xml
 <MyNumericControl/>
 ```
-But wait, **crow** is searching for the default template wich should be an embedded with the full name of the class ending with the `template`extension. (`#MyNumericControl.MyNumericControl.template`). But no problem, you may still define an inline template in `IML` without actually creating the default one:
+But wait, **crow** is searching for the default template wich should be embedded with the full name of the class ending with the `template`extension. (`#MyNumericControl.MyNumericControl.template`). But no problem, you may still define an inline template in `IML` without actually creating the default one:
 ```xml
 <MyNumericControl>
   <Template>
@@ -68,7 +68,7 @@ But wait, **crow** is searching for the default template wich should be an embed
 ```
 (Note that the template tag must have at least one widget, or crow will still search for the default one)
 
-In the [first binding tutorial](first-binding), we learn about linking to the `DataSource`. Here we have to link to another control in the graphic tree. Templates binding has a special syntax to allow binding from inside at any level with the same semantic: "`./templateMember`", and dont forget the `{}` as for all binding expressions.
+In the [first binding tutorial](first-binding), we learn about linking to the `DataSource`. Here we have to link to another control in the graphic tree. Templates binding has a special syntax to allow binding from inside at any level with the same syntax: "`./templateMember`", and don't forget the `{}` as for all binding expressions.
 ```xml
 <MyNumericControl Minimum="0" Maximum="100" Value="50">
   <Template>
@@ -106,7 +106,7 @@ public virtual double Value	{
     }
 }
 ```
-Make the same test for all 3 properties (min, max and value). And now you are ready to edit with 2 way binding. The syntax to achieve this is as simple as the template binding, just add "`²`" in front of your binding expression to make it works in the two way, also label are not editable, so let use [TextBox](Crow.TextBox):
+Make the same test for all 3 properties (min, max and value). And now you are ready to edit with 2 way binding. The syntax to achieve this is as simple as the template binding, just add "`²`" in front of your binding expression to make it works in both ways, also labels are not editables, so let use [TextBox](Crow.TextBox):
 ```csharp
 <MyNumericControl Minimum="0" Maximum="100" Value="50">
   <Template>
@@ -118,7 +118,7 @@ Make the same test for all 3 properties (min, max and value). And now you are re
   </Template>
 </MyNumericControl>
 ```
-To make things a bit more visual, we could use the [Gauge](Crow.Gauge) class of **crow**. And because the `Gauge` control is not an editable one, no neew to make 2 way bindings to be notify of changes.
+To make things a bit more visual, we could use the [Gauge](Crow.Gauge) class of **crow**. And because the `Gauge` control is not an editable one, no need to make a 2 way binding to be notify of changes in the `Gauge` values.
 ```csharp
 <MyNumericControl Minimum="0" Maximum="100" Value="50">
   <Template>
