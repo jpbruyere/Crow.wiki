@@ -1,9 +1,9 @@
-In **crow** evert thing is template. Due to the high perfromance of the binding system that compile expression in `MSIL`, it is transprent for normal users, and all the interface may be completely visualy reworked without touching code.
+In **crow** everything is template. Due to the high performance of the binding system that compile expression in `MSIL`, it is transprent for normal users, and all the interface may be completely visually reworked without touching code.
 
 When working with template, you have to divide your your analysis in two steps:
 
 - What functionality my control should offer.
-- What visual apparence should it have.
+- What visual appearance should it have.
 
 The second being very flexible, due to the `onload` compilation of `IML`, if you decide not to embed your template into your assembly, the final user would have the possibility to completely rework the ui to better fits his needs, without modifying it's internal.
 
