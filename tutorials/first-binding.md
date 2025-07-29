@@ -45,7 +45,7 @@ You may also notify changes to the IML component without actually creating the p
 
 As soon as a binding is expressed in IML, the binding system will listen to changes with that name.
 
-If the class that you want to use as binding provider has not implemented the `IValueChange` interface, the initial value of the target member will be load on startup but no change will be noticed.
+If the class that you want to use as binding provider has not implemented the `IValueChange` interface, the initial value of the target member will be loaded on startup but no change will be noticed.
 
 The typical implementation for value change is has follow, the only requirement is the `ValueChange event`, but it's common to add helper method to ease notifications:
 
@@ -72,10 +72,10 @@ public bool Status {
   }
 }
 ```
-**crow** implement two ways to set default and recurent values.
+**crow** implement two ways to set default and recurrent values.
 
 # The default attribute
-Each time you define a new crow property, you may decorate it with the [Default] attribute.
+Each time you define a new crow property, you may decorate it with the `[DefaultValue]` attribute.
 ```csharp
 [DefaultValue (true)]
 public bool Status {
@@ -86,6 +86,8 @@ public bool Status {
   }
 }
 ```
+If the property is not a value type, default value should be expressed as a `string` and a `Parse` method must be provided in the target type. See for example the `Margin` property of the `Widget` class. The type of that property is `Size`, which implement a static `Parse` method.
+
 # The style system
 All the embedded files in assemblies ending with the `.style` extension will be loaded for styling. There you may declare global properties per widget type, or use special `style` name that you will set in the `Style` property of your control:
 
